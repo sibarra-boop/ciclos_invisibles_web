@@ -3,10 +3,11 @@
   <defs>
     <style>
       .cls-1 {
-        fill: #f7ece4;
-        font-family: AcuminPro-Regular, 'Acumin Pro';
-        font-size: 33px;
-        isolation: isolate;
+        fill: none;
+        stroke: #f7ece4;
+        stroke-width: 1.6px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
       }
 
       .cls-2 {
@@ -17,5 +18,5 @@
     </style>
   </defs>
   <circle class="cls-2" cx="29.65" cy="29.65" r="29"/>
-  <text class="cls-1" transform="translate(44.09 17.65) rotate(-180)"><tspan x="0" y="0">←</tspan></text>
+  <path class="cls-1" d="M18.05 29.65h23.2M34.05 22.45l7.2 7.2-7.2 7.2"/>
 </svg>

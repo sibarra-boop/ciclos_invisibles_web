@@ -31,10 +31,43 @@ const tabuSlides = tabuStatements.flatMap((description, index) => [
 ]);
 
 let isChanging = false;
-const fadeDuration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 240;
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function wait(duration) {
-  return new Promise((resolve) => window.setTimeout(resolve, duration));
+/*
+ * Cambio de slide con dirección.
+ * Anterior: el activo sale hacia x -30 y el nuevo entra desde x 30.
+ * Siguiente: al revés, el activo sale hacia x 30 y el nuevo entra desde x -30.
+ */
+const SLIDE_OFFSET = 30;
+const exitTiming = { duration: reduceMotion ? 0 : 550, easing: "cubic-bezier(0.55, 0, 0.75, 0.25)", fill: "forwards" };
+const enterTiming = { duration: reduceMotion ? 0 : 750, easing: "cubic-bezier(0.2, 0.7, 0.3, 1)", fill: "forwards" };
+
+function slideOut(direction) {
+  const x = direction === "previous" ? -SLIDE_OFFSET : SLIDE_OFFSET;
+  return art.animate(
+    [
+      { opacity: 1, transform: "translateX(0)" },
+      { opacity: 0, transform: `translateX(${x}px)` },
+    ],
+    exitTiming,
+  );
+}
+
+function slideIn(direction) {
+  const x = direction === "previous" ? SLIDE_OFFSET : -SLIDE_OFFSET;
+  return art.animate(
+    [
+      { opacity: 0, transform: `translateX(${x}px)` },
+      { opacity: 1, transform: "translateX(0)" },
+    ],
+    enterTiming,
+  );
+}
+
+async function preloadSvg(src) {
+  const image = new Image();
+  image.src = src;
+  await image.decode();
 }
 
 function loadSvg(object, src) {
@@ -58,7 +91,7 @@ function loadSvg(object, src) {
   });
 }
 
-async function showRandomTabu() {
+async function showRandomTabu(direction) {
   if (isChanging) {
     return;
   }
@@ -75,15 +108,13 @@ async function showRandomTabu() {
   arrows.forEach((arrow) => {
     arrow.disabled = true;
   });
-  scene.dataset.galleryChanging = "true";
+
+  // La salida y la descarga del siguiente SVG corren al mismo tiempo.
+  const exit = slideOut(direction);
 
   try {
-    await wait(fadeDuration);
-
     try {
-      const nextImage = new Image();
-      nextImage.src = nextSlide.src;
-      await nextImage.decode();
+      await Promise.all([exit.finished, preloadSvg(nextSlide.src)]);
       await loadSvg(art, nextSlide.src);
     } catch (error) {
       status.textContent = "No se pudo cargar el siguiente tabú.";
@@ -93,7 +124,12 @@ async function showRandomTabu() {
     art.setAttribute("aria-label", nextSlide.description);
     status.textContent = nextSlide.description;
   } finally {
-    delete scene.dataset.galleryChanging;
+    // Entra el nuevo (o regresa el actual si falló la carga).
+    const enter = slideIn(direction);
+    exit.cancel();
+    await enter.finished;
+    enter.cancel();
+
     arrows.forEach((arrow) => {
       arrow.disabled = false;
     });
@@ -102,5 +138,6 @@ async function showRandomTabu() {
 }
 
 arrows.forEach((arrow) => {
-  arrow.addEventListener("click", showRandomTabu);
+  const direction = arrow.classList.contains("tabues-arrow--previous") ? "previous" : "next";
+  arrow.addEventListener("click", () => showRandomTabu(direction));
 });

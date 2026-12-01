@@ -364,7 +364,7 @@
   </circle>
   <circle class="cls-6" cx="627.66" cy="312.66" r="54.29"/>
   <circle class="cls-14" cx="0" cy="0" r="7.3">
-    <animateMotion begin="2s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
+    <animateMotion begin="-10s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
       <mpath xlink:href="#white-path-main"/>
     </animateMotion>
   </circle>
@@ -379,20 +379,20 @@
   <text class="cls-22" transform="translate(73.71 429.47)"><tspan x="0" y="0">Alteraciones del sueño</tspan></text>
   <circle class="cls-4" cx="185.73" cy="142.26" r="90"/>
   <ellipse class="cls-16" cx="0" cy="0" rx="6.65" ry="7.01">
-    <animateMotion begin="3s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
+    <animateMotion begin="-9s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
       <mpath xlink:href="#white-path-main"/>
     </animateMotion>
   </ellipse>
   <text class="cls-22" transform="translate(155.89 105.19)"><tspan class="cls-30" x="0" y="0">Mayor sensibilidad</tspan></text>
   <circle class="cls-3" cx="353.35" cy="232.27" r="90"/>
   <circle class="cls-16" cx="0" cy="0" r="6.7">
-    <animateMotion begin="4s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
+    <animateMotion begin="-8s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
       <mpath xlink:href="#white-path-secondary"/>
     </animateMotion>
   </circle>
   <circle class="cls-2" cx="515.82" cy="90" r="90"/>
   <circle class="cls-26" cx="0" cy="0" r="7.16">
-    <animateMotion begin="6s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
+    <animateMotion begin="-6s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
       <mpath xlink:href="#white-path-secondary"/>
     </animateMotion>
   </circle>
