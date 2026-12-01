@@ -6,6 +6,7 @@
 @import "../../css/style.css";
 @import "../../css/internos.css";
 @import "../../css/externos.css";
+@import "./typography.css";
 
 :focus-visible {
   outline: 3px solid var(--lime);

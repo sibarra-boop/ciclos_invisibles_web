@@ -2,6 +2,7 @@
 import CycleNav from "../components/navigation/CycleNav.astro";
 import type { InternalPhaseContent } from "../data/types";
 import { assetUrl, inlineSvg } from "../lib/assets";
+import { plainText, richText } from "../lib/rich-text";
 import BaseLayout from "./BaseLayout.astro";
 import "../../css/ovulacion.css";
 
@@ -23,7 +24,7 @@ const diagram = /<svg[^>]*\b(role|aria-label|aria-labelledby)=/.test(svg)
 
 <BaseLayout
   title={`${pageTitle} | Ciclos Invisibles`}
-  description={topic.description}
+  description={plainText(topic.description)}
   bodyClass="cycle-phase-page"
 >
   <main class="ovulation">
@@ -31,7 +32,7 @@ const diagram = /<svg[^>]*\b(role|aria-label|aria-labelledby)=/.test(svg)
       <div class="ovulation__intro">
         <p class="ovulation__eyebrow">Fases del ciclo</p>
         <h1 id={`${topic.slug}-title`}>{pageTitle}</h1>
-        <p class="ovulation__description">{topic.description}</p>
+        <p class="ovulation__description" set:html={richText(topic.description)} />
       </div>
 
       <figure
@@ -57,7 +58,7 @@ const diagram = /<svg[^>]*\b(role|aria-label|aria-labelledby)=/.test(svg)
     >
       <article class="ovulation__influence">
         <h2>¿Qué más influye?</h2>
-        <p>{topic.influence}</p>
+        <p set:html={richText(topic.influence)} />
       </article>
 
       <div class="ovulation__notes">
@@ -69,7 +70,7 @@ const diagram = /<svg[^>]*\b(role|aria-label|aria-labelledby)=/.test(svg)
         </article>
         <article class="ovulation__fact">
           <h2>Sabías que...</h2>
-          <p>{topic.fact}</p>
+          <p set:html={richText(topic.fact)} />
         </article>
       </div>
 

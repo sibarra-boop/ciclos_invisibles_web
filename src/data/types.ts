@@ -8,6 +8,7 @@ export interface TopicRoute {
 }
 
 export interface TopicContent extends TopicRoute {
+  /** Admite **negrita** y *itálica* (ver src/lib/rich-text.ts). Lo mismo influence y fact. */
   description: string;
   image: string;
   imageAlt: string;

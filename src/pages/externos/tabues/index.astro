@@ -1,12 +1,27 @@
 ---
-import { assetUrl } from "../../../lib/assets";
+import { assetUrl, inlineSvg } from "../../../lib/assets";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import "../../../../css/ovulacion.css";
 
-const tabuAssets = Array.from({ length: 5 }, (_, index) => [
-  assetUrl(`/img/internos/tabu_interno${index + 1}.svg`),
-  assetUrl(`/img/externos/tabu_externo${index + 1}.svg`),
-]).flat();
+/*
+ * Slides de la galería: cada tabú tiene su versión interna y externa.
+ * Los SVG van inline (dentro de <template>) en lugar de cargarse con <object>:
+ * no dependen de la red, usan las fuentes de la página y funcionan igual en dev y en producción.
+ * Los nombres de fuente de Illustrator no coinciden con los de Typekit; se agregan como alternativa.
+ */
+const typekitFonts = (svg: string) =>
+  svg
+    .replaceAll("AJensonPro-Capt, 'Adobe Jenson Pro'", "AJensonPro-Capt, 'Adobe Jenson Pro', adobe-jenson-pro-caption, serif")
+    .replaceAll("AJensonPro-ItSubh, 'Adobe Jenson Pro'", "AJensonPro-ItSubh, 'Adobe Jenson Pro', adobe-jenson-pro-subhead, serif")
+    .replaceAll("AcuminPro-Regular, 'Acumin Pro'", "AcuminPro-Regular, 'Acumin Pro', acumin-pro, sans-serif")
+    .replace("<svg", '<svg aria-hidden="true" focusable="false"');
+
+const tabuSlides = Array.from({ length: 5 }, (_, index) => [
+  `/img/internos/tabu_interno${index + 1}.svg`,
+  `/img/externos/tabu_externo${index + 1}.svg`,
+])
+  .flat()
+  .map((path) => typekitFonts(inlineSvg(path)));
 ---
 
 <BaseLayout
@@ -28,16 +43,16 @@ const tabuAssets = Array.from({ length: 5 }, (_, index) => [
         class="tabues-scene"
         role="group"
         aria-label="Un mito y una realidad sobre la menstruación"
-        data-tabu-assets={JSON.stringify(tabuAssets)}
         data-gallery-active="true"
       >
-        <object
+        <div
           class="tabues-art"
-          data={assetUrl("/img/internos/tabu_interno1.svg")}
-          type="image/svg+xml"
           role="img"
           aria-label="Tabú: «Ya eres toda una mujercita». Realidad: La menstruación no dicta qué es ser mujer ni define mi identidad de género."
-        ></object>
+        >
+          <Fragment set:html={tabuSlides[0]} />
+        </div>
+        {tabuSlides.map((svg) => <template class="tabues-slide" set:html={svg} />)}
         <article class="tabues-panel tabues-panel--taboo">
           <span class="tabues-label">El tabú</span>
           <p class="tabues-quote">“Seguro no<br />puedes hacer<br />nada.”</p>
@@ -121,5 +136,7 @@ const tabuAssets = Array.from({ length: 5 }, (_, index) => [
       </a>
     </section>
   </main>
-  <script src="../../../../js/tabues-gallery.js"></script>
+  <script>
+    import "../../../scripts/tabues-gallery";
+  </script>
 </BaseLayout>
