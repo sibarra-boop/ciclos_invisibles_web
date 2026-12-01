@@ -545,6 +545,7 @@ svg {
 .chart-link span {
   background: none;
   border: 0;
+  text-shadow: 0px 0px 5px var(--verde);
 }
 .chart-link p {
   opacity: .8;

@@ -41,6 +41,62 @@
   white-space: normal;
 }
 
+/* Home en mobile: texto a la izquierda y el diagrama sólo con los títulos */
+@media (max-width: 640px) {
+  .home-hero .intro {
+    text-align: left;
+  }
+
+  .home-hero .intro p {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  #chart .chart-1 {
+    display: none;
+  }
+
+  /*
+   * El diagrama gira y sus etiquetas salían por los lados: el ancho de la página
+   * cambiaba en cada vuelta y el navegador reajustaba el zoom (saltos).
+   * El padding deja espacio fijo para que círculos y etiquetas giren dentro de la caja,
+   * y el clip garantiza que nada empuje el ancho de la página.
+   */
+  .home-hero #chart {
+    width: 100%;
+    height: auto;
+    padding: 28px clamp(40px, 12vw, 56px);
+    overflow: hidden;
+    overflow: clip;
+  }
+
+  .home-hero #chart svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* Círculos de los temas más pequeños; las órbitas conservan su tamaño */
+  .home-hero #chart .circle-link circle {
+    transform: scale(0.75);
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  /*
+   * Etiquetas más pequeñas y en dos líneas si hace falta.
+   * width: max-content con tope evita que el ancho cambie según cuánto espacio
+   * queda hacia el borde mientras giran.
+   */
+  .home-hero #chart .chart-link {
+    width: max-content;
+    max-width: 6.5em;
+    font-size: 0.75rem;
+    line-height: 1.1;
+    white-space: normal;
+  }
+}
+
 .circle-link:focus-visible {
   outline: none;
 }
