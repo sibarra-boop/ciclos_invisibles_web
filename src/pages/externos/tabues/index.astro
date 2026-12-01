@@ -2,6 +2,11 @@
 import { assetUrl } from "../../../lib/assets";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import "../../../../css/ovulacion.css";
+
+const tabuAssets = Array.from({ length: 5 }, (_, index) => [
+  assetUrl(`/img/internos/tabu_interno${index + 1}.svg`),
+  assetUrl(`/img/externos/tabu_externo${index + 1}.svg`),
+]).flat();
 ---
 
 <BaseLayout
@@ -19,8 +24,20 @@ import "../../../../css/ovulacion.css";
         </p>
       </div>
 
-      <div class="tabues-scene" aria-label="Un mito y una realidad sobre la menstruación">
-        <img class="tabues-art" src={assetUrl("/img/externos/tabues-formas.svg")} alt="" />
+      <div
+        class="tabues-scene"
+        role="group"
+        aria-label="Un mito y una realidad sobre la menstruación"
+        data-tabu-assets={JSON.stringify(tabuAssets)}
+        data-gallery-active="true"
+      >
+        <object
+          class="tabues-art"
+          data={assetUrl("/img/internos/tabu_interno1.svg")}
+          type="image/svg+xml"
+          role="img"
+          aria-label="Tabú: «Ya eres toda una mujercita». Realidad: La menstruación no dicta qué es ser mujer ni define mi identidad de género."
+        ></object>
         <article class="tabues-panel tabues-panel--taboo">
           <span class="tabues-label">El tabú</span>
           <p class="tabues-quote">“Seguro no<br />puedes hacer<br />nada.”</p>
@@ -31,12 +48,13 @@ import "../../../../css/ovulacion.css";
             Puedo continuar<br />con mis actividades,<br />aunque a veces<br />necesite adaptarlas<br />según el dolor o<br />el cansancio.
           </p>
         </article>
-        <a class="tabues-arrow tabues-arrow--previous" href="/externos/informacion/" aria-label="Ir a Información y cuidados, estímulo anterior">
+        <button class="tabues-arrow tabues-arrow--previous" type="button" aria-label="Mostrar otro tabú aleatorio (flecha izquierda)">
           <img src={assetUrl("/img/externos/flecha1tabues.svg")} alt="" />
-        </a>
-        <a class="tabues-arrow tabues-arrow--next" href="/externos/sueno/" aria-label="Ir a Sueño, siguiente estímulo">
+        </button>
+        <button class="tabues-arrow tabues-arrow--next" type="button" aria-label="Mostrar otro tabú aleatorio (flecha derecha)">
           <img src={assetUrl("/img/externos/flecha2tabues.svg")} alt="" />
-        </a>
+        </button>
+        <span class="tabues-gallery-status" role="status" aria-live="polite"></span>
       </div>
     </section>
 
@@ -103,4 +121,5 @@ import "../../../../css/ovulacion.css";
       </a>
     </section>
   </main>
+  <script src="../../../../js/tabues-gallery.js"></script>
 </BaseLayout>

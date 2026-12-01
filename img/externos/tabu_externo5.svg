@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1366 768">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        letter-spacing: 0em;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4, .cls-5, .cls-6, .cls-7, .cls-8 {
+        isolation: isolate;
+      }
+
+      .cls-5 {
+        font-size: 41px;
+      }
+
+      .cls-5, .cls-7, .cls-8 {
+        fill: #fff0e6;
+      }
+
+      .cls-5, .cls-8 {
+        font-family: Ciclos-Regular, Ciclos;
+      }
+
+      .cls-9 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-2);
+        opacity: .94;
+      }
+
+      .cls-7 {
+        font-family: AcuminPro-Regular, 'Acumin Pro';
+        font-size: 22px;
+      }
+
+      .cls-10 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-11 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-12 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-13 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-14 {
+        letter-spacing: 0em;
+      }
+
+      .cls-8 {
+        font-size: 65px;
+      }
+
+      .cls-15 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-16 {
+        letter-spacing: 0em;
+      }
+
+      .cls-17 {
+        letter-spacing: 0em;
+      }
+
+      .cls-18 {
+        fill: none;
+        stroke: #fff0e6;
+        stroke-width: 1.3px;
+      }
+
+      .cls-19 {
+        letter-spacing: .06em;
+      }
+
+      .cls-20 {
+        letter-spacing: .02em;
+      }
+
+      .cls-21 {
+        letter-spacing: .02em;
+      }
+
+      .cls-22 {
+        letter-spacing: .02em;
+      }
+
+      .cls-23 {
+        letter-spacing: .03em;
+      }
+
+      .cls-24 {
+        letter-spacing: .03em;
+      }
+
+      .cls-25 {
+        letter-spacing: 0em;
+      }
+    </style>
+    <style>
+      #forma-tabu,
+      #forma-respuesta {
+        transform-box: fill-box;
+        transform-origin: center;
+        transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1);
+      }
+
+      svg:hover #forma-tabu {
+        transform: translate(8px, -4px) scale(1.05);
+      }
+
+      svg:hover #forma-respuesta {
+        transform: translate(-8px, 6px) scale(1.05);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #forma-tabu,
+        #forma-respuesta {
+          transition: none;
+        }
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="287.37" y1="690.15" x2="288.07" y2="691.15" gradientTransform="translate(-154379.6044 348520.6228) scale(538.2142 -504.0173)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f1847c"><animate attributeName="stop-color" dur="9s" values="#f1847c;#cc8171;#f1847c" repeatCount="indefinite"/></stop>
+      <stop offset=".58" stop-color="#cc8171" stop-opacity=".91"><animate attributeName="stop-color" dur="9s" values="#cc8171;#637f58;#cc8171" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#637f58" stop-opacity=".7"><animate attributeName="stop-color" dur="9s" values="#637f58;#f1847c;#637f58" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="287.55" y1="690.29" x2="288.25" y2="691.19" gradientTransform="translate(-168963.5154 380278.5061) scale(590.2337 -550.0007)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b9871" stop-opacity=".72"><animate attributeName="stop-color" dur="9s" values="#8b9871;#547f50;#8b9871" repeatCount="indefinite"/></stop>
+      <stop offset=".65" stop-color="#547f50" stop-opacity=".86"><animate attributeName="stop-color" dur="9s" values="#547f50;#97b878;#547f50" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#97b878" stop-opacity=".86"><animate attributeName="stop-color" dur="9s" values="#97b878;#8b9871;#97b878" repeatCount="indefinite"/></stop>
+    </linearGradient>
+  </defs>
+  <g id="Formas-centrales">
+    <path id="forma-tabu" class="cls-3" d="M243.11,307.87c40-109,151-190,257-184,103,3,140,78,193,154,70,95,92,207,8,276-57,46-124,37-183,58-88,32-185,14-241-44C207.11,496.87,202.11,402.87,243.11,307.87Z">
+      <animate attributeName="d" dur="7.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" values="M243.11,307.87c40-109,151-190,257-184,103,3,140,78,193,154,70,95,92,207,8,276-57,46-124,37-183,58-88,32-185,14-241-44C207.11,496.87,202.11,402.87,243.11,307.87Z;M243.11,307.87c60,-87,165,-210,257,-184,118,-12,151,96,193,154,58,110,101,220,8,276-74,72-145,48-183,58-72,22-165,3-241,-44C193.11,499.87,218.11,391.87,243.11,307.87Z;M243.11,307.87c40-109,151-190,257-184,103,3,140,78,193,154,70,95,92,207,8,276-57,46-124,37-183,58-88,32-185,14-241-44C207.11,496.87,202.11,402.87,243.11,307.87Z"/>
+    </path>
+    <path id="forma-respuesta" class="cls-6" d="M689.11,276.87c60-87,106-170,256-170,131,2,259,123,260,274,1,101-28,207-101,254-76,49-142-5-212,14-83,20-171,4-230-65C588.11,498.87,604.11,399.87,689.11,276.87Z">
+      <animate attributeName="d" begin="1s" dur="8.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" values="M689.11,276.87c60-87,106-170,256-170,131,2,259,123,260,274,1,101-28,207-101,254-76,49-142-5-212,14-83,20-171,4-230-65C588.11,498.87,604.11,399.87,689.11,276.87Z;M689.11,276.87c78,-74,117,-184,256,-170,112,-10,242,139,260,274,22,118,-13,220,-101,254-94,69-157,-20-212,14-66,10-155,-8-230,-65C566.11,484.87,622.11,415.87,689.11,276.87Z;M689.11,276.87c60-87,106-170,256-170,131,2,259,123,260,274,1,101-28,207-101,254-76,49-142-5-212,14-83,20-171,4-230-65C588.11,498.87,604.11,399.87,689.11,276.87Z"/>
+    </path>
+  </g>
+  <path class="cls-18" d="M423.11,210.87h89c12.71,0,23,10.3,23,23h0c0,12.7-10.29,23-23,23h-89c-12.7,0-23-10.3-23-23h0C400.11,221.17,410.41,210.87,423.11,210.87Z"/>
+  <text class="cls-7" transform="translate(434.53 240.87)"><tspan class="cls-15" x="0" y="0">E</tspan><tspan class="cls-9" x="12.91" y="0">l tabú</tspan></text>
+  <g class="cls-4">
+    <text class="cls-8" transform="translate(239.06 353.87)"><tspan x="0" y="0">“Que no se note </tspan><tspan x="99.97" y="51">que es</tspan><tspan class="cls-23" x="270.33" y="51">t</tspan><tspan class="cls-1" x="291.85" y="51">ás </tspan><tspan x="28.24" y="110">menstruan</tspan><tspan class="cls-13" x="320.54" y="110">d</tspan><tspan x="352.46" y="110">o.”</tspan></text>
+  </g>
+  <path class="cls-18" d="M891.11,210.87h122c12.71,0,23,10.3,23,23h0c0,12.7-10.29,23-23,23h-122c-12.7,0-23-10.3-23-23h0C868.11,221.17,878.41,210.87,891.11,210.87Z"/>
+  <text class="cls-7" transform="translate(898.37 240.87)"><tspan class="cls-25" x="0" y="0">L</tspan><tspan x="12.52" y="0">a </tspan><tspan class="cls-17" x="29.72" y="0">r</tspan><tspan x="37.29" y="0">eali</tspan><tspan class="cls-14" x="70.86" y="0">d</tspan><tspan x="83.29" y="0">ad</tspan></text>
+  <g class="cls-4">
+    <text class="cls-5" transform="translate(776.06 328.66)"><tspan x="0" y="0">“</tspan><tspan class="cls-12" x="24.6" y="0">N</tspan><tspan x="55.39" y="0">o </tspan><tspan class="cls-10" x="86.47" y="0">d</tspan><tspan x="107.01" y="0">eb</tspan><tspan class="cls-20" x="144.61" y="0">er</tspan><tspan x="179.41" y="0">ía ten</tspan><tspan class="cls-21" x="273.18" y="0">e</tspan><tspan x="292.61" y="0">r </tspan><tspan x="19.56" y="43">que escon</tspan><tspan class="cls-11" x="189.25" y="43">d</tspan><tspan class="cls-21" x="209.79" y="43">e</tspan><tspan x="229.23" y="43">r un</tspan><tspan x="16.48" y="86" xml:space="preserve"> p</tspan><tspan class="cls-22" x="46.29" y="86">r</tspan><tspan class="cls-2" x="61.46" y="86">oceso natural </tspan><tspan x="7.52" y="129">para e</tspan><tspan class="cls-19" x="107.73" y="129">v</tspan><tspan x="128.02" y="129">i</tspan><tspan class="cls-24" x="138.15" y="129">t</tspan><tspan x="151.72" y="129">ar bur</tspan><tspan class="cls-16" x="249.87" y="129">l</tspan><tspan x="262.05" y="129">as </tspan><tspan x="15.13" y="172">o incomodidad.”</tspan></text>
+  </g>
+</svg>

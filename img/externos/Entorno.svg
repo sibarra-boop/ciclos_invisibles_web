@@ -339,13 +339,13 @@
     <circle class="cls-26" cx="617.53" cy="275.4" r="12.43"/>
     <circle class="cls-6" cx="353.94" cy="466.88" r="65.9"/>
     <circle class="cls-20" cx="353.94" cy="466.88" r="12.43"/>
-    <text class="cls-4" transform="translate(361.45 45.24)"><tspan class="cls-34" x="0" y="0">E</tspan><tspan class="cls-29" x="10.84" y="0">s</tspan><tspan x="19.26" y="0">pa</tspan><tspan class="cls-36" x="39.04" y="0">c</tspan><tspan class="cls-24" x="48.29" y="0">io</tspan></text>
-    <text class="cls-4" transform="translate(366.18 64.04)"><tspan x="0" y="0">y </tspan><tspan class="cls-22" x="13.21" y="0">b</tspan><tspan class="cls-24" x="23.54" y="0">ien</tspan><tspan class="cls-36" x="47.41" y="0">e</tspan><tspan class="cls-30" x="56.97" y="0">s</tspan><tspan class="cls-18" x="65.41" y="0">tar</tspan></text>
-    <text class="cls-4" transform="translate(0 254.03)"><tspan x="0" y="0">R</tspan><tspan class="cls-35" x="11.56" y="0">i</tspan><tspan class="cls-31" x="15.89" y="0">t</tspan><tspan x="21.49" y="0">mo</tspan></text>
-    <text class="cls-4" transform="translate(2.05 272.64)"><tspan x="0" y="0">de </tspan><tspan class="cls-23" x="24.25" y="0">v</tspan><tspan x="33.01" y="0">i</tspan><tspan class="cls-28" x="37.28" y="0">d</tspan><tspan class="cls-24" x="47.45" y="0">a</tspan></text>
-    <text class="cls-4" transform="translate(661.42 255.4)"><tspan x="0" y="0">Condi</tspan><tspan class="cls-36" x="46.98" y="0">c</tspan><tspan x="56.23" y="0">ion</tspan><tspan class="cls-36" x="80.58" y="0">e</tspan><tspan x="90.14" y="0">s</tspan></text>
-    <text class="cls-4" transform="translate(662.1 274.68)"><tspan x="0" y="0">de </tspan><tspan class="cls-32" x="24.25" y="0">t</tspan><tspan class="cls-27" x="29.84" y="0">r</tspan><tspan class="cls-24" x="35.87" y="0">ab</tspan><tspan class="cls-21" x="55.67" y="0">a</tspan><tspan x="65.25" y="0">jo</tspan></text>
-    <text class="cls-4" transform="translate(375.5 481.64)"><tspan x="0" y="0">R</tspan><tspan class="cls-33" x="11.56" y="0">e</tspan><tspan class="cls-18" x="21.08" y="0">d</tspan><tspan class="cls-37" x="31.36" y="0">e</tspan><tspan x="40.91" y="0">s</tspan></text>
-    <text class="cls-4" transform="translate(375.65 500.5)"><tspan x="0" y="0">de a</tspan><tspan class="cls-33" x="33.77" y="0">p</tspan><tspan class="cls-34" x="44.14" y="0">o</tspan><tspan x="54.12" y="0">yo</tspan></text>
+    <text class="cls-4" transform="translate(361.45 45.24)"><tspan class="cls-34" x="0" y="0">Espacio</tspan></text>
+    <text class="cls-4" transform="translate(366.18 64.04)"><tspan x="0" y="0">y bienestar</tspan></text>
+    <text class="cls-4" transform="translate(0 254.03)"><tspan x="0" y="0">Ritmo</tspan></text>
+    <text class="cls-4" transform="translate(2.05 272.64)"><tspan x="0" y="0">de vida</tspan></text>
+    <text class="cls-4" transform="translate(661.42 255.4)"><tspan x="0" y="0">Condiciones</tspan></text>
+    <text class="cls-4" transform="translate(662.1 274.68)"><tspan x="0" y="0">de trabajo</tspan></text>
+    <text class="cls-4" transform="translate(375.5 481.64)"><tspan x="0" y="0">Redes</tspan></text>
+    <text class="cls-4" transform="translate(375.65 500.5)"><tspan x="0" y="0">de apoyo</tspan></text>
   </g>
 </svg>

@@ -295,18 +295,18 @@
   <circle id="autopercepcion-glow-change" class="cls-3" cx="784.95" cy="166.82" r="59.81"/>
   <circle id="autopercepcion-dot-change" class="cls-17" cx="784.15" cy="165.83" r="5.9"/>
   <g>
-    <text class="cls-10" transform="translate(77.88 249.46)"><tspan class="cls-22" x="0" y="0">I</tspan><tspan class="cls-20" x="4.77" y="0">m</tspan><tspan class="cls-15" x="19.89" y="0">agen</tspan></text>
-    <text class="cls-10" transform="translate(77.34 268.86)"><tspan class="cls-29" x="0" y="0">c</tspan><tspan x="9.2" y="0">o</tspan><tspan class="cls-23" x="19.1" y="0">r</tspan><tspan class="cls-28" x="25.25" y="0">p</tspan><tspan class="cls-15" x="35.62" y="0">o</tspan><tspan class="cls-18" x="45.52" y="0">r</tspan><tspan x="51.55" y="0">al</tspan></text>
+    <text class="cls-10" transform="translate(77.88 249.46)"><tspan class="cls-22" x="0" y="0">Imagen</tspan></text>
+    <text class="cls-10" transform="translate(77.34 268.86)"><tspan class="cls-29" x="0" y="0">corporal</tspan></text>
   </g>
-  <text class="cls-10" transform="translate(537.54 310.84)"><tspan class="cls-19" x="0" y="0">A</tspan><tspan class="cls-32" x="11.65" y="0">u</tspan><tspan class="cls-25" x="21.87" y="0">t</tspan><tspan class="cls-27" x="27.49" y="0">o</tspan><tspan x="37.49" y="0">c</tspan><tspan class="cls-24" x="46.6" y="0">r</tspan><tspan class="cls-31" x="52.81" y="0">í</tspan><tspan class="cls-21" x="57.15" y="0">t</tspan><tspan x="62.82" y="0">ica</tspan></text>
+  <text class="cls-10" transform="translate(537.54 310.84)"><tspan class="cls-19" x="0" y="0">Autocrítica</tspan></text>
   <g>
-    <text class="cls-10" transform="translate(737.07 126.32)"><tspan x="0" y="0">R</tspan><tspan class="cls-13" x="11.56" y="0">e</tspan><tspan class="cls-20" x="21.02" y="0">l</tspan><tspan x="25.18" y="0">a</tspan><tspan class="cls-34" x="34.7" y="0">c</tspan><tspan class="cls-15" x="43.96" y="0">ión</tspan></text>
-    <text class="cls-10" transform="translate(738.14 145.18)"><tspan class="cls-30" x="0" y="0">c</tspan><tspan class="cls-15" x="9.2" y="0">on </tspan><tspan class="cls-13" x="33.84" y="0">e</tspan><tspan class="cls-15" x="43.31" y="0">l cam</tspan><tspan class="cls-13" x="85.98" y="0">b</tspan><tspan x="96.32" y="0">io</tspan></text>
+    <text class="cls-10" transform="translate(737.07 126.32)"><tspan x="0" y="0">Relación</tspan></text>
+    <text class="cls-10" transform="translate(738.14 145.18)"><tspan class="cls-30" x="0" y="0">con el cambio</tspan></text>
   </g>
   <circle id="autopercepcion-glow-image" class="cls-2" cx="107.15" cy="211.76" r="47.55"/>
   <circle id="autopercepcion-dot-image" class="cls-17" cx="106.89" cy="211.44" r="4.85"/>
   <circle id="autopercepcion-glow-confidence" class="cls-1" cx="357.59" cy="128.15" r="56.38"/>
   <circle id="autopercepcion-dot-confidence" class="cls-14" cx="358.6" cy="129.57" r="4.85"/>
   <circle id="autopercepcion-dot-criticism" class="cls-16" cx="574.62" cy="279.98" r="4.85"/>
-  <text class="cls-10" transform="translate(319.66 103.44)"><tspan x="0" y="0">Con</tspan><tspan class="cls-33" x="32.44" y="0">f</tspan><tspan class="cls-20" x="37.66" y="0">i</tspan><tspan x="41.81" y="0">a</tspan><tspan class="cls-26" x="51.33" y="0">n</tspan><tspan x="61.47" y="0">za</tspan></text>
+  <text class="cls-10" transform="translate(319.66 103.44)"><tspan x="0" y="0">Confianza</tspan></text>
 </svg>
