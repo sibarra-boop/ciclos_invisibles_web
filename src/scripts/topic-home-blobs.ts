@@ -1,5 +1,5 @@
 /*
- * Animación orgánica de los blobs del diagrama de /internos (GSAP).
+ * Animaciones orgánicas de los blobs de las portadas Interno y Externo (GSAP).
  *
  * Cada blob es un <path> cerrado hecho de curvas cúbicas. Se separa en vértices
  * (puntos de anclaje) y cada vértice arrastra sus dos manijas, así la curva se
@@ -105,7 +105,7 @@ function parsePath(d: string): { start: Point; segments: Segment[] } {
         lastControl = null;
         break;
       default:
-        throw new Error(`internos-blobs: comando de path no soportado "${command}"`);
+        throw new Error(`topic-home-blobs: comando de path no soportado "${command}"`);
     }
   }
 
@@ -226,6 +226,7 @@ function followPointer(blob: Blob, event: PointerEvent) {
     vertex.moveMouseX(dx * scale);
     vertex.moveMouseY(dy * scale);
   }
+
 }
 
 function releasePointer(blob: Blob) {
@@ -237,17 +238,37 @@ function releasePointer(blob: Blob) {
 
 /* ---------- Conexión con la vista ---------- */
 
-function init() {
-  const figure = document.querySelector<HTMLElement>(".internos-home__graphic");
-  if (!figure || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+function initFigure(figure: HTMLElement) {
+  const isExternal = figure.classList.contains("externos-home__graphic");
+  const blobs: Blob[] = [];
+  const triggers: Array<{ element: SVGElement; blob: Blob }> = [];
 
-  // Un blob por fase: el <path> directo dentro de su <a>. El orden del SVG ya es el del ciclo.
-  const byHref = new Map<string, Blob>();
-  for (const path of figure.querySelectorAll<SVGPathElement>("a[href] > path")) {
-    const href = path.parentElement?.getAttribute("href");
-    if (href && !byHref.has(href)) byHref.set(href, createBlob(path));
+  if (isExternal) {
+    for (const path of figure.querySelectorAll<SVGPathElement>(
+      ".externos-home__blob, .externos-home__node-blob",
+    )) {
+      const blob = createBlob(path);
+      blobs.push(blob);
+      triggers.push({ element: path.closest<SVGAElement>("a[href]") ?? path, blob });
+    }
+  } else {
+    // Un blob por fase; los enlaces duplicados a formas y etiquetas comparten animación.
+    const byHref = new Map<string, Blob>();
+    for (const path of figure.querySelectorAll<SVGPathElement>("a[href] > path")) {
+      const href = path.parentElement?.getAttribute("href");
+      if (href && !byHref.has(href)) {
+        const blob = createBlob(path);
+        byHref.set(href, blob);
+        blobs.push(blob);
+      }
+    }
+
+    for (const link of figure.querySelectorAll<SVGAElement>("a[href]")) {
+      const blob = byHref.get(link.getAttribute("href") ?? "");
+      if (blob) triggers.push({ element: link, blob });
+    }
   }
-  const blobs = [...byHref.values()];
+
   if (blobs.length === 0) return;
 
   // Redibuja sólo lo que se está moviendo (la ola marca dirty; el mouse se revisa por valor).
@@ -261,31 +282,39 @@ function init() {
     }
   });
 
-  // Hover y mousemove: tanto la forma como la etiqueta de la fase activan su blob.
-  for (const link of figure.querySelectorAll<SVGAElement>("a[href]")) {
-    const blob = byHref.get(link.getAttribute("href") ?? "");
-    if (!blob) continue;
-    link.addEventListener("pointerenter", () => playWave(blob));
-    link.addEventListener("pointermove", (event) => followPointer(blob, event));
-    link.addEventListener("pointerleave", () => releasePointer(blob));
-    link.addEventListener("focus", () => playWave(blob));
+  // Hover y mousemove de etiquetas/enlaces o de los propios blobs.
+  for (const { element, blob } of triggers) {
+    element.addEventListener("pointerenter", () => playWave(blob));
+    element.addEventListener("pointermove", (event) => followPointer(blob, event));
+    element.addEventListener("pointerleave", () => releasePointer(blob));
+    element.addEventListener("focus", () => playWave(blob));
   }
 
-  // "Explora las fases": lleva al diagrama si no está a la vista y recorre el ciclo.
-  const button = document.querySelector<HTMLAnchorElement>('.internos-home .button[href="#fases"]');
+  // El botón lleva al diagrama y recorre los blobs en stagger.
+  const button = figure.closest("main")?.querySelector<HTMLAnchorElement>(`.button[href="#${figure.id}"]`);
   button?.addEventListener("click", (event) => {
     event.preventDefault();
     const rect = figure.getBoundingClientRect();
     const visible = rect.top >= 0 && rect.bottom <= window.innerHeight;
     if (!visible) figure.scrollIntoView({ behavior: "smooth", block: "center" });
-    history.replaceState(null, "", "#fases");
+    history.replaceState(null, "", `#${figure.id}`);
 
     blobs.forEach((blob, index) => {
       blob.wave?.kill();
       blob.wave = undefined;
-      playWave(blob, (visible ? 0 : 0.45) + index * 0.35);
+      playWave(blob, (visible ? 0 : 0.45) + index * (isExternal ? 0.28 : 0.35));
     });
   });
+}
+
+function init() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  for (const figure of document.querySelectorAll<HTMLElement>(
+    ".internos-home__graphic, .externos-home__graphic",
+  )) {
+    initFigure(figure);
+  }
 }
 
 init();

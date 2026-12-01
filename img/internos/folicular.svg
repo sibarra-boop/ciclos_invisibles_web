@@ -118,6 +118,58 @@
       .cls-21 {
         letter-spacing: -.07em;
       }
+
+      .phase-blob {
+        animation: internal-blob-breathe 6.3s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+
+      @keyframes internal-blob-breathe {
+        0%, 100% {
+          transform: scale(1);
+        }
+
+        50% {
+          transform: scale(1.04, 1.06);
+        }
+      }
+
+      text,
+      .info-annotation {
+        animation: internal-info-cycle 8s ease-in-out infinite;
+      }
+
+      @keyframes internal-info-cycle {
+        0%, 38% {
+          opacity: 1;
+        }
+
+        48%, 72% {
+          opacity: 0;
+        }
+
+        82%, 100% {
+          opacity: 1;
+        }
+      }
+
+      svg:hover text,
+      svg:hover .info-annotation {
+        animation: none;
+        opacity: 1;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .phase-blob {
+          animation: none;
+        }
+
+        text,
+        .info-annotation {
+          animation: none;
+        }
+      }
     </style>
     <radialGradient id="radial-gradient" cx="-399.65" cy="-198.45" fx="-399.65" fy="-198.45" r=".5" gradientTransform="translate(192072.7413 -95016.6878) scale(480 -480)" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#b3c679" stop-opacity=".48"/>
@@ -144,7 +196,7 @@
   </defs>
   <circle class="cls-13" cx="240" cy="240" r="240"/>
   <circle class="cls-12" cx="740" cy="310" r="290"/>
-  <path class="cls-20" d="M340,300c-12-82,59-127,146-128,73-3,55-62,139-99,68-32,149,0,181,61,46,84,29,159,19,215-13,71-107,118-180,80-55-34-82,5-153,17-72,15-148-45-152-146Z"/>
+  <path class="cls-20 phase-blob" d="M340,300c-12-82,59-127,146-128,73-3,55-62,139-99,68-32,149,0,181,61,46,84,29,159,19,215-13,71-107,118-180,80-55-34-82,5-153,17-72,15-148-45-152-146Z"/>
   <circle class="cls-4" cx="790" cy="255" r="163"/>
   <circle class="cls-9" cx="435" cy="335" r="16"/>
   <circle class="cls-14" cx="435" cy="335" r="10"/>
@@ -207,18 +259,18 @@
   <text class="cls-17" transform="translate(337 105)"><tspan class="cls-21" x="0" y="0">Varios folículos</tspan></text>
   <text class="cls-17" transform="translate(337 125)"><tspan x="0" y="0">comienzan a madurar</tspan></text>
   <text class="cls-17" transform="translate(337 145)"><tspan x="0" y="0">en el ovario.</tspan></text>
-  <path class="cls-3" d="M439,139l51,113"/>
+  <path class="cls-3 info-annotation" d="M439,139l51,113"/>
   <text class="cls-18" transform="translate(877 36)"><tspan x="0" y="0">Estrógenos</tspan></text>
   <text class="cls-17" transform="translate(877 58)"><tspan x="0" y="0">Aumentan de forma</tspan></text>
   <text class="cls-17" transform="translate(877 78)"><tspan x="0" y="0">gradual, preparando</tspan></text>
   <text class="cls-17" transform="translate(877 98)"><tspan x="0" y="0">el cuerpo para la</tspan></text>
   <text class="cls-17" transform="translate(877 118)"><tspan x="0" y="0">ovulación.</tspan></text>
-  <path class="cls-3" d="M861,51l-69,120"/>
+  <path class="cls-3 info-annotation" d="M861,51l-69,120"/>
   <circle class="cls-16" cx="791" cy="174" r="9"/>
   <circle class="cls-19" cx="791" cy="174" r="25"/>
   <text class="cls-18" transform="translate(903 385)"><tspan x="0" y="0">Folículo dominante</tspan></text>
   <text class="cls-17" transform="translate(903 408)"><tspan x="0" y="0">Uno de los folículos</tspan></text>
   <text class="cls-17" transform="translate(903 428)"><tspan x="0" y="0">se desarrolla más</tspan></text>
   <text class="cls-17" transform="translate(903 448)"><tspan x="0" y="0">que los demás.</tspan></text>
-  <path class="cls-3" d="M890,393l-94-79"/>
+  <path class="cls-3 info-annotation" d="M890,393l-94-79"/>
 </svg>

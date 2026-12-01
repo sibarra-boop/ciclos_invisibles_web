@@ -1,5 +1,5 @@
 ---
-import { assetUrl } from "../../../lib/assets";
+import { assetUrl, inlineSvg } from "../../../lib/assets";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 ---
 
@@ -19,11 +19,12 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
         </p>
       </div>
 
-      <figure class="stress-diagram">
-        <img
-          src={assetUrl("/img/externos/autopercepcion.svg")}
-          alt="Diagrama sobre autopercepción con confianza, imagen corporal, autocrítica y relación con el cambio."
-        />
+      <figure
+        class="stress-diagram"
+        role="img"
+        aria-label="Diagrama sobre autopercepción con confianza, imagen corporal, autocrítica y relación con el cambio."
+      >
+        <Fragment set:html={inlineSvg("/img/externos/autopercepcion.svg")} />
       </figure>
     </section>
 
@@ -35,26 +36,19 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
         <ul class="stress-influence-list" aria-label="Factores relacionados con la autopercepción">
           <li>
             <a href="/externos/entorno/">
-              <svg viewBox="0 0 42 36" aria-hidden="true">
-                <path d="M5 5.5h20a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4H14l-7 6v-6H5a4 4 0 0 1-4-4v-11a4 4 0 0 1 4-4Z"></path>
-                <path d="M17 10h16a4 4 0 0 1 4 4v11a4 4 0 0 1-4 4h-3l-5 5v-5"></path>
-              </svg>
+              <img src={assetUrl("/img/externos/mensaje1auto.svg")} alt="" />
               <span>Mensajes<br />sociales</span>
             </a>
           </li>
           <li>
             <a href="/externos/tabues/">
-              <svg viewBox="0 0 36 36" aria-hidden="true">
-                <path d="M18 31S4.5 22.8 4.5 13.8a7.1 7.1 0 0 1 13.5-3.1 7.1 7.1 0 0 1 13.5 3.1C31.5 22.8 18 31 18 31Z"></path>
-              </svg>
+              <img src={assetUrl("/img/externos/corazon2auto.svg")} alt="" />
               <span>Comparación</span>
             </a>
           </li>
           <li>
             <a href="/externos/informacion/">
-              <svg viewBox="0 0 42 36" aria-hidden="true">
-                <path d="M21 32V16m0 8c-7 0-12-5-12-12 7 0 12 5 12 12Zm0-4c0-7 5-12 12-12 0 7-5 12-12 12Zm-9 13c-3-7-2-13 3-17m18 17c3-7 2-13-3-17"></path>
-              </svg>
+              <img src={assetUrl("/img/externos/flor3auto.svg")} alt="" />
               <span>Hábitos de<br />autocuidado</span>
             </a>
           </li>
@@ -109,6 +103,9 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
           </li>
         </ol>
       </nav>
+      <a class="button external-relations-button" href="../#conexiones">
+        <span>Explora más relaciones</span>
+      </a>
     </section>
   </main>
 </BaseLayout>

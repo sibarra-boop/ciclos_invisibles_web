@@ -5,8 +5,8 @@
 
     @font-face {
         font-family: 'Ciclos';
-        src: url('../fonts/Ciclos.woff2') format('woff2'),
-             url('../fonts/Ciclos.ttf') format('truetype');
+        src: url('../../fonts/Ciclos.woff2') format('woff2'),
+             url('../../fonts/Ciclos.ttf') format('truetype');
       }
 
       .cls-1 {
@@ -18,7 +18,7 @@
       }
 
       .cls-3 {
-        font-family: AJensonPro-ItSubh, 'Adobe Jenson Pro';
+        font-family: 'Ciclos', serif;
         font-size: 65px;
         font-style: italic;
       }

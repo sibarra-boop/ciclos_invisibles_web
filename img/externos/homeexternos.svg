@@ -3,9 +3,10 @@
   <defs>
     <style>
       @font-face {
-        font-family: 'Ciclos';
-        src: url('../../fonts/Ciclos.woff2') format('woff2'),
-             url('../../fonts/Ciclos.ttf') format('truetype');
+        font-family: "Ciclos";
+        src: url("../../fonts/Ciclos.woff2") format("woff2");
+        font-weight: normal;
+        font-style: normal;
       }
 
       .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
@@ -214,10 +215,10 @@
     <path class="cls-4" d="M165,303c50,122,143,224,80,248"/>
     <path class="cls-5" d="M245,551c112-94,299-94,414,1"/>
   </g>
-  <path class="cls-11" d="M331,153c70-15,143,39,202,21,65-18,127,38,93,102-13,51,18,116-40,160-54,48-138,20-187,45-80,31-145-29-128-106,10-55-29-127,20-175C302,179,313,161,331,153Z"/>
-  <path class="cls-21" d="M466,153c82-23,155,21,165,88,31,75-19,157-84,183-72,33-126-1-175,23-65,15-99-38-66-97,27-56,34-122,94-157C424,174,439,162,466,153Z"/>
-  <path class="cls-23" d="M455,197c67,0,135,43,131,109-2,56-52,103-111,137-59,37-126-14-152-67-25-51,18-112,65-145C409,216,432,198,455,197Z"/>
-  <path class="cls-22" d="M403,227c56-20,130,15,167,64,30,45-28,110-87,140-56,30-121-17-144-60C321,329,346,251,403,227Z"/>
+  <path class="cls-11 externos-home__blob" d="M331,153c70-15,143,39,202,21,65-18,127,38,93,102-13,51,18,116-40,160-54,48-138,20-187,45-80,31-145-29-128-106,10-55-29-127,20-175C302,179,313,161,331,153Z"/>
+  <path class="cls-21 externos-home__blob" d="M466,153c82-23,155,21,165,88,31,75-19,157-84,183-72,33-126-1-175,23-65,15-99-38-66-97,27-56,34-122,94-157C424,174,439,162,466,153Z"/>
+  <path class="cls-23 externos-home__blob" d="M455,197c67,0,135,43,131,109-2,56-52,103-111,137-59,37-126-14-152-67-25-51,18-112,65-145C409,216,432,198,455,197Z"/>
+  <path class="cls-22 externos-home__blob" d="M403,227c56-20,130,15,167,64,30,45-28,110-87,140-56,30-121-17-144-60C321,329,346,251,403,227Z"/>
   <g class="cls-17">
     <text class="cls-15" transform="translate(344.67 286.64)"><tspan x="0" y="0">Lo externo</tspan></text>
   </g>
@@ -225,27 +226,27 @@
     <text class="cls-9" transform="translate(332.21 315.04)"><tspan x="0" y="0">también nos transforma</tspan></text>
   </g>
   <a href="/externos/tabues/" aria-label="Tabúes">
-    <circle class="cls-26" cx="246" cy="74" r="51"/>
+    <path class="cls-26 externos-home__node-blob" d="M246,23C274.17,23 297,45.83 297,74C297,102.17 274.17,125 246,125C217.83,125 195,102.17 195,74C195,45.83 217.83,23 246,23Z"/>
     <circle class="cls-18" cx="246" cy="74" r="5"/>
   </a>
   <a href="/externos/sueno/" aria-label="Sueño">
-    <circle class="cls-25" cx="660" cy="74" r="52"/>
+    <path class="cls-25 externos-home__node-blob" d="M660,22C688.72,22 712,45.28 712,74C712,102.72 688.72,126 660,126C631.28,126 608,102.72 608,74C608,45.28 631.28,22 660,22Z"/>
     <circle class="cls-18" cx="660" cy="74" r="5"/>
   </a>
   <a href="/externos/estres/" aria-label="Estrés">
-    <circle class="cls-24" cx="771" cy="303" r="52"/>
+    <path class="cls-24 externos-home__node-blob" d="M771,251C799.72,251 823,274.28 823,303C823,331.72 799.72,355 771,355C742.28,355 719,331.72 719,303C719,274.28 742.28,251 771,251Z"/>
     <circle class="cls-18" cx="771" cy="303" r="5"/>
   </a>
   <a href="/externos/autopercepcion/" aria-label="Autopercepción">
-    <circle class="cls-28" cx="659" cy="552" r="52"/>
+    <path class="cls-28 externos-home__node-blob" d="M659,500C687.72,500 711,523.28 711,552C711,580.72 687.72,604 659,604C630.28,604 607,580.72 607,552C607,523.28 630.28,500 659,500Z"/>
     <circle class="cls-18" cx="659" cy="552" r="5"/>
   </a>
   <a href="/externos/entorno/" aria-label="Entorno">
-    <circle class="cls-27" cx="245" cy="551" r="52"/>
+    <path class="cls-27 externos-home__node-blob" d="M245,499C273.72,499 297,522.28 297,551C297,579.72 273.72,603 245,603C216.28,603 193,579.72 193,551C193,522.28 216.28,499 245,499Z"/>
     <circle class="cls-18" cx="245" cy="551" r="5"/>
   </a>
   <a href="/externos/informacion/" aria-label="Información y cuidados">
-    <circle class="cls-29" cx="165" cy="303" r="52"/>
+    <path class="cls-29 externos-home__node-blob" d="M165,251C193.72,251 217,274.28 217,303C217,331.72 193.72,355 165,355C136.28,355 113,331.72 113,303C113,274.28 136.28,251 165,251Z"/>
     <circle class="cls-18" cx="165" cy="303" r="5"/>
   </a>
   <a href="/externos/tabues/" aria-label="Tabúes">
@@ -278,11 +279,9 @@
     <text class="cls-10" transform="translate(0 309)"><tspan x="0" y="0">Información</tspan></text>
   </g>
   </a>
-  <a href="/externos/entorno/" aria-label="Entorno">
+  <a href="/externos/entorno/" aria-label="Externo">
   <g class="cls-17">
     <text class="cls-16" transform="translate(107 560)"><tspan x="0" y="0">Externo</tspan></text>
-  </g>
-  </a>
   </g>
   </a>
   <a href="/externos/informacion/" aria-label="Información y cuidados">

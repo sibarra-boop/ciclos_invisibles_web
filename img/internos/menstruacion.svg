@@ -221,6 +221,58 @@
       .cls-49 {
         letter-spacing: 0em;
       }
+
+      .phase-blob {
+        animation: internal-blob-breathe 6s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+
+      @keyframes internal-blob-breathe {
+        0%, 100% {
+          transform: scale(1);
+        }
+
+        50% {
+          transform: scale(1.04, 1.06);
+        }
+      }
+
+      text,
+      .info-annotation {
+        animation: internal-info-cycle 8s ease-in-out infinite;
+      }
+
+      @keyframes internal-info-cycle {
+        0%, 38% {
+          opacity: 1;
+        }
+
+        48%, 72% {
+          opacity: 0;
+        }
+
+        82%, 100% {
+          opacity: 1;
+        }
+      }
+
+      svg:hover text,
+      svg:hover .info-annotation {
+        animation: none;
+        opacity: 1;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .phase-blob {
+          animation: none;
+        }
+
+        text,
+        .info-annotation {
+          animation: none;
+        }
+      }
     </style>
     <linearGradient id="linear-gradient" x1="-2447.98" y1="-492.83" x2="-2446.98" y2="-493.83" gradientTransform="translate(1297941.5248 -187919.4347) scale(530.21 -381.3824)" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#b5d8ae" stop-opacity=".48"/>
@@ -245,7 +297,7 @@
     <radialGradient id="radial-gradient-8" cx="-2413.7" cy="-502.51" fx="-2413.7" fy="-502.51" xlink:href="#radial-gradient-2"/>
     <radialGradient id="radial-gradient-9" cx="-2413.56" cy="-502.97" fx="-2413.56" fy="-502.97" xlink:href="#radial-gradient-2"/>
   </defs>
-  <path class="cls-6" d="M41.62,139.5c73-39,116-5,157-52,59-67,124-66,175-6,52,60,107,39,143,96,38,61-10,131-66,168-55,37-93,8-142,44-66,48-123,30-159-11-41-48-90-30-128-90C-15.38,231.5-2.38,165.5,41.62,139.5Z"/>
+  <path class="cls-6 phase-blob" d="M41.62,139.5c73-39,116-5,157-52,59-67,124-66,175-6,52,60,107,39,143,96,38,61-10,131-66,168-55,37-93,8-142,44-66,48-123,30-159-11-41-48-90-30-128-90C-15.38,231.5-2.38,165.5,41.62,139.5Z"/>
   <circle class="cls-2" cx="320.62" cy="236.5" r="185"/>
   <circle class="cls-1" cx="320.62" cy="236.5" r="160"/>
   <g>
@@ -258,7 +310,7 @@
     <path class="cls-17" d="M311.62,155.5c52-3,74,39,120,34,41-4,60-17,76-3,16,17,6,38-15,40"/>
   </g>
   <path class="cls-3" d="M231.8,190.55q18,17.23,33.61,11.49t28.8,15.78,30.01-10.04,30.01-4.31,34.81-12.92c-31.21,37.32-56.42,77.5-76.82,132.04C291.81,268.05,266.61,227.87,231.8,190.55Z"/>
-  <g>
+  <g class="info-annotation">
     <path class="cls-16" d="M174.62,63.5l92,121"/>
     <path class="cls-16" d="M487.62,24.5l-150,189"/>
     <path class="cls-16" d="M500.62,380.5l-150,16"/>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59.3 59.3">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f7ece4;
+        font-family: AcuminPro-Regular, 'Acumin Pro';
+        font-size: 33px;
+        isolation: isolate;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #f7ece4;
+        stroke-width: 1.3px;
+      }
+    </style>
+  </defs>
+  <circle class="cls-2" cx="29.65" cy="29.65" r="29"/>
+  <text class="cls-1" transform="translate(44.09 17.65) rotate(-180)"><tspan x="0" y="0">←</tspan></text>
+</svg>

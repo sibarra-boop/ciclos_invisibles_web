@@ -34,7 +34,12 @@ const diagram = /<svg[^>]*\b(role|aria-label|aria-labelledby)=/.test(svg)
         <p class="ovulation__description">{topic.description}</p>
       </div>
 
-      <figure class="ovulation__diagram">
+      <figure
+        class:list={[
+          "ovulation__diagram",
+          topic.slug === "fase-folicular" && "ovulation__diagram--follicular",
+        ]}
+      >
         <Fragment set:html={diagram} />
       </figure>
 
@@ -69,7 +74,11 @@ const diagram = /<svg[^>]*\b(role|aria-label|aria-labelledby)=/.test(svg)
       </div>
 
       <a class="ovulation__explore" href="/">
-        <img class="ovulation__explore-graphic" src={assetUrl(topic.exploreImage)} alt="" aria-hidden="true" />
+        <span
+          class="ovulation__explore-blob"
+          style={`--explore-mask: url("${assetUrl(topic.exploreImage)}")`}
+          aria-hidden="true"
+        ></span>
         <span>Explora<br />más relaciones</span>
         <span class="ovulation__arrow" aria-hidden="true">→</span>
       </a>

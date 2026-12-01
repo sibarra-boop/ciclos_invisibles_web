@@ -1,5 +1,5 @@
 ---
-import { assetUrl } from "../../../lib/assets";
+import { assetUrl, inlineSvg } from "../../../lib/assets";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 ---
 
@@ -19,11 +19,12 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
         </p>
       </div>
 
-      <figure class="stress-diagram">
-        <img
-          src={assetUrl("/img/externos/sueno.svg")}
-          alt="Diagrama sobre cómo cambia el sueño durante las fases folicular, ovulatoria, lútea y menstrual."
-        />
+      <figure
+        class="stress-diagram"
+        role="img"
+        aria-label="Diagrama sobre cómo cambia el sueño durante las fases folicular, ovulatoria, lútea y menstrual."
+      >
+        <Fragment set:html={inlineSvg("/img/externos/sueno.svg")} />
       </figure>
     </section>
 
@@ -35,26 +36,19 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
         <ul class="stress-influence-list" aria-label="Factores que pueden influir en el sueño">
           <li>
             <a href="/externos/estres/">
-              <svg viewBox="0 0 36 36" aria-hidden="true">
-                <rect x="4" y="6" width="25" height="19"></rect>
-                <path d="M1.5 29h30M8 25v4m17-4v4"></path>
-              </svg>
+              <img src={assetUrl("/img/externos/pantalla1sueno.svg")} alt="" />
               <span>Uso de<br />pantallas</span>
             </a>
           </li>
           <li>
             <a href="/externos/entorno/">
-              <svg viewBox="0 0 36 36" aria-hidden="true">
-                <path d="M25.8 25.7A13.3 13.3 0 0 1 11 4.3 13.5 13.5 0 1 0 31.7 20a13.2 13.2 0 0 1-5.9 5.7Z"></path>
-              </svg>
+              <img src={assetUrl("/img/externos/luna2sueno.svg")} alt="" />
               <span>Rutina y<br />carga laboral</span>
             </a>
           </li>
           <li>
             <a href="/externos/entorno/">
-              <svg viewBox="0 0 36 36" aria-hidden="true">
-                <path d="m3 17 15-13 15 13M8 14v18h20V14M15 32v-9h6v9"></path>
-              </svg>
+              <img src={assetUrl("/img/externos/casa3sueno.svg")} alt="" />
               <span>Condiciones<br />del entorno</span>
             </a>
           </li>
@@ -109,6 +103,9 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
           </li>
         </ol>
       </nav>
+      <a class="button external-relations-button" href="../#conexiones">
+        <span>Explora más relaciones</span>
+      </a>
     </section>
   </main>
 </BaseLayout>

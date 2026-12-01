@@ -2,9 +2,15 @@
 <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1061.35 454.01">
   <defs>
     <style>
+      @font-face {
+        font-family: 'Ciclos';
+        src: url('../../fonts/Ciclos.woff2') format('woff2');
+        font-weight: normal;
+        font-style: normal;
+      }
 
       .cls-1 {
-        font-family: Arial, sans-serif;
+        font-family: 'Ciclos', serif;
         font-size: 22px;
         font-weight: 700;
       }
@@ -275,7 +281,7 @@
       }
 
       .cls-4 {
-        font-family: Arial, sans-serif;
+        font-family: 'Ciclos', serif;
         font-size: 20px;
       }
     </style>

@@ -1,5 +1,5 @@
 ---
-import { assetUrl } from "../../../lib/assets";
+import { assetUrl, inlineSvg } from "../../../lib/assets";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 ---
 
@@ -19,11 +19,12 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
         </p>
       </div>
 
-      <figure class="stress-diagram">
-        <img
-          src={assetUrl("/img/externos/entorno.svg")}
-          alt="Diagrama de factores del entorno: ritmo de vida, espacio y bienestar, condiciones de trabajo y redes de apoyo."
-        />
+      <figure
+        class="stress-diagram"
+        role="img"
+        aria-label="Diagrama de factores del entorno: ritmo de vida, espacio y bienestar, condiciones de trabajo y redes de apoyo."
+      >
+        <Fragment set:html={inlineSvg("/img/externos/entorno.svg")} />
       </figure>
     </section>
 
@@ -35,29 +36,19 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
         <ul class="stress-influence-list" aria-label="Factores que influyen en el entorno">
           <li>
             <a href="/externos/estres/">
-              <svg viewBox="0 0 36 36" aria-hidden="true">
-                <rect x="4" y="7" width="28" height="25" rx="3"></rect>
-                <path d="M11 4v6m14-6v6M4 14h28"></path>
-              </svg>
+              <img src={assetUrl("/img/externos/libreta1entorno.svg")} alt="" />
               <span>Organización<br />del tiempo</span>
             </a>
           </li>
           <li>
             <a href="/externos/autopercepcion/">
-              <svg viewBox="0 0 36 36" aria-hidden="true">
-                <path d="m3 17 15-13 15 13M8 14v18h20V14M15 32v-9h6v9"></path>
-              </svg>
+              <img src={assetUrl("/img/externos/casa2entorno.svg")} alt="" />
               <span>Espacio<br />cotidiano</span>
             </a>
           </li>
           <li>
             <a href="/externos/autopercepcion/">
-              <svg viewBox="0 0 42 36" aria-hidden="true">
-                <circle cx="10" cy="10" r="4.5"></circle>
-                <circle cx="21" cy="8" r="4.5"></circle>
-                <circle cx="32" cy="10" r="4.5"></circle>
-                <path d="M2.5 29v-3a7.5 7.5 0 0 1 15 0v3m-4-1v-5a7.5 7.5 0 0 1 15 0v5m-4-3v-3a7.5 7.5 0 0 1 15 0v3"></path>
-              </svg>
+              <img src={assetUrl("/img/externos/person3entorno.svg")} alt="" />
               <span>Redes y<br />vínculos</span>
             </a>
           </li>
@@ -112,6 +103,9 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
           </li>
         </ol>
       </nav>
+      <a class="button external-relations-button" href="../#conexiones">
+        <span>Explora más relaciones</span>
+      </a>
     </section>
   </main>
 </BaseLayout>

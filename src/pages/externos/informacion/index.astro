@@ -1,4 +1,5 @@
 ---
+import { assetUrl, inlineSvg } from "../../../lib/assets";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 ---
 
@@ -18,11 +19,12 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
         </p>
       </div>
 
-      <figure class="stress-diagram">
-        <img
-          src="/img/externos/info.svg"
-          alt="Diagrama de herramientas de cuidado: infórmate, cuida tu cuerpo, atiende señales, descansa, busca apoyo y prácticas cotidianas."
-        />
+      <figure
+        class="stress-diagram"
+        role="img"
+        aria-label="Diagrama de herramientas de cuidado: infórmate, cuida tu cuerpo, atiende señales, descansa, busca apoyo y prácticas cotidianas."
+      >
+        <Fragment set:html={inlineSvg("/img/externos/info.svg")} />
       </figure>
     </section>
 
@@ -34,16 +36,19 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
         <ul class="stress-influence-list" aria-label="Herramientas de cuidado">
           <li>
             <a href="/externos/autopercepcion/">
+              <img src={assetUrl("/img/externos/person1info.svg")} alt="" />
               <span>Alimentación consciente</span>
             </a>
           </li>
           <li>
             <a href="/externos/sueno/">
+              <img src={assetUrl("/img/externos/energia2info.svg")} alt="" />
               <span>Movimiento y energía</span>
             </a>
           </li>
           <li>
             <a href="/externos/estres/">
+              <img src={assetUrl("/img/externos/casa3info.svg")} alt="" />
               <span>Bienestar emocional</span>
             </a>
           </li>
@@ -98,6 +103,9 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
           </li>
         </ol>
       </nav>
+      <a class="button external-relations-button" href="../#conexiones">
+        <span>Explora más relaciones</span>
+      </a>
     </section>
   </main>
 </BaseLayout>

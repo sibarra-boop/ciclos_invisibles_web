@@ -173,6 +173,58 @@
       .cls-30 {
         letter-spacing: 0em;
       }
+
+      .phase-blob {
+        animation: internal-blob-breathe 6.4s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+
+      @keyframes internal-blob-breathe {
+        0%, 100% {
+          transform: scale(1);
+        }
+
+        50% {
+          transform: scale(1.04, 1.06);
+        }
+      }
+
+      text,
+      .info-annotation {
+        animation: internal-info-cycle 8s ease-in-out infinite;
+      }
+
+      @keyframes internal-info-cycle {
+        0%, 38% {
+          opacity: 1;
+        }
+
+        48%, 72% {
+          opacity: 0;
+        }
+
+        82%, 100% {
+          opacity: 1;
+        }
+      }
+
+      svg:hover text,
+      svg:hover .info-annotation {
+        animation: none;
+        opacity: 1;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .phase-blob {
+          animation: none;
+        }
+
+        text,
+        .info-annotation {
+          animation: none;
+        }
+      }
     </style>
     <radialGradient id="radial-gradient" cx="-1224.86" cy="965.08" fx="-1224.86" fy="965.08" r=".5" gradientTransform="translate(695558.8426 -357330.0482) scale(567.6387 370.5134)" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#c9e173" stop-opacity=".46"/>
@@ -191,7 +243,7 @@
       <stop offset="1" stop-color="#a778c9" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <path class="cls-25" d="M2.9,242.19c1-88,73-111,148-108,63-2,69-72,156-75,93-6,131,83,190,103,59,16,86,85,62,145-16,42-66,59-125,98-71,44-119-30-193,5-80,39-163,16-203-45C5.9,315.19-6.1,280.19,2.9,242.19Z"/>
+  <path class="cls-25 phase-blob" d="M2.9,242.19c1-88,73-111,148-108,63-2,69-72,156-75,93-6,131,83,190,103,59,16,86,85,62,145-16,42-66,59-125,98-71,44-119-30-193,5-80,39-163,16-203-45C5.9,315.19-6.1,280.19,2.9,242.19Z"/>
   <path class="cls-14" d="M15.9,372.19c53-52,50-96,125-123,76-27,107-81,193-88,79-7,147,2,197,50,36,35,30,80-2,107-46,38-110,4-168,2-75-3-133,7-186,8-73,0-89,30-116,74"/>
   <circle class="cls-4" cx="88.9" cy="322.19" r="8"/>
   <circle class="cls-15" cx="88.9" cy="322.19" r="6.24"/>
@@ -238,14 +290,14 @@
   <circle class="cls-12" cx="416.9" cy="235.19" r="181"/>
   <circle class="cls-23" cx="460.9" cy="163.19" r="28"/>
   <circle class="cls-28" cx="461.88" cy="170.03" r="9"/>
-  <path class="cls-26" d="M192.9,60.19l172,141"/>
+  <path class="cls-26 info-annotation" d="M192.9,60.19l172,141"/>
   <g class="cls-10">
     <text class="cls-3" transform="translate(58.9 33.19)"><tspan x="0" y="0">Cuerpo Lúteo</tspan></text>
     <text class="cls-8" transform="translate(58.9 58.19)"><tspan x="0" y="0">Se forma a partir</tspan></text>
     <text class="cls-8" transform="translate(58.9 77.39)"><tspan x="0" y="0">del folículo que</tspan></text>
     <text class="cls-8" transform="translate(66.48 96.59)"><tspan x="0" y="0">liberó el óvulo.</tspan></text>
   </g>
-  <path class="cls-26" d="M543.9,29.19l-74,125"/>
+  <path class="cls-26 info-annotation" d="M543.9,29.19l-74,125"/>
   <g class="cls-10">
     <text class="cls-1" transform="translate(550.9 15.19)"><tspan x="0" y="0">Progesterona</tspan></text>  </g>
   <g class="cls-10">
@@ -253,7 +305,7 @@
     <text class="cls-8" transform="translate(550.9 58.39)"><tspan x="0" y="0">fase y ayuda a</tspan></text>
     <text class="cls-8" transform="translate(550.9 77.59)"><tspan x="0" y="0">preparar el endometrio.</tspan></text>
   </g>
-  <path class="cls-26" d="M517.9,273.19l11,31"/>
+  <path class="cls-26 info-annotation" d="M517.9,273.19l11,31"/>
   <g class="cls-10">
     <text class="cls-6" transform="translate(534.9 313.19)"><tspan x="0" y="0">Si no hay embarazo</tspan></text>
   </g>

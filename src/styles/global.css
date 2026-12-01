@@ -92,7 +92,7 @@
   fill: var(--lime);
 }
 
-/* /internos: el brillo de cada blob lo anima GSAP con --blob-brightness (src/scripts/internos-blobs.ts) */
+/* El brillo de los blobs de portada lo anima GSAP con --blob-brightness. */
 .internos-home__graphic a > path {
   --blob-brightness: 1;
   filter: brightness(var(--blob-brightness));
