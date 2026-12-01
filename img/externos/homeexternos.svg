@@ -269,11 +269,6 @@
     <text class="cls-12" transform="translate(716 560)"><tspan x="0" y="0">Autopercepción</tspan></text>
   </g>
   </a>
-  <a href="/externos/entorno/" aria-label="Entorno">
-  <g class="cls-17">
-    <text class="cls-16" transform="translate(107 560)"><tspan x="0" y="0">Entorno</tspan></text>
-  </g>
-  </a>
   <a href="/externos/informacion/" aria-label="Información y cuidados">
   <g class="cls-17">
     <text class="cls-10" transform="translate(0 309)"><tspan x="0" y="0">Información</tspan></text>
@@ -281,7 +276,7 @@
   </a>
   <a href="/externos/entorno/" aria-label="Externo">
   <g class="cls-17">
-    <text class="cls-16" transform="translate(107 560)"><tspan x="0" y="0">Externo</tspan></text>
+    <text class="cls-16" transform="translate(107 560)"><tspan x="0" y="0">Entorno</tspan></text>
   </g>
   </a>
   <a href="/externos/informacion/" aria-label="Información y cuidados">
