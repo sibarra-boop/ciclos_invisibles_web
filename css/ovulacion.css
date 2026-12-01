@@ -119,13 +119,6 @@ body.cycle-phase-page .site-header__brand {
 
 .ovulation__feelings li {
   padding: 7px 11px;
-  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
-}
-
-.ovulation__feelings li:hover {
-  border-color: var(--cream);
-  background-color: var(--cream);
-  color: var(--verde);
 }
 
 .ovulation__insights {

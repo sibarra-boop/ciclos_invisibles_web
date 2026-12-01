@@ -531,15 +531,44 @@ svg {
 }
 
 .chart-link span {
-  background-color: #354d34;
-  border: 1px solid currentColor
+  background: none;
+  border: 0;
 }
 .chart-link p {
   opacity: .8;
 }
-.circle-link:hover circle {
-  opacity: 0.8;
-  filter: invert(1);
+
+.circle-link circle {
+  transition: filter 160ms ease;
+}
+
+#tabues,
+#ovulacion {
+  --circle-glow: #f2a5a0;
+}
+
+#estres,
+#lutea,
+#entorno {
+  --circle-glow: #b3a1d9;
+}
+
+#auto,
+#sueno,
+#folicular {
+  --circle-glow: #e9e77d;
+}
+
+#info,
+#menstrual {
+  --circle-glow: #ef937f;
+}
+
+.circle-link:hover circle,
+.circle-link:focus-visible circle,
+.circle-link:active circle {
+  filter: drop-shadow(0 0 7px var(--circle-glow))
+    drop-shadow(0 0 14px var(--circle-glow));
 }
 /* svg */
 .center-mark {

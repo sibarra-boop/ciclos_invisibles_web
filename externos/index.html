@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Externo | Ciclos invisibles</title>
     <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/internos.css" />
     <link rel="stylesheet" href="../css/externos.css" />
   </head>
-  <body>
+  <body class="externos-home">
     <div class="page-shell">
       <header class="site-header">
         <a href="../" class="site-header__brand" aria-label="Ciclos invisibles, inicio">
@@ -21,18 +22,18 @@
       </header>
 
      <main class="hero">
-        <section class="intro" aria-label="externos-title">
+        <section class="intro" aria-labelledby="externos-title">
           <div class="topic-home__content">
             <h1 id="externos-title" class="subtitle">Nada sucede de manera aislada.</h1>
             <p class="topic-home__description">
-              Explora los factores externos que se relacionan con tu bienestar menstrual y descubre cómo forman parte de una misma red.
+              Lo que sabemos, sentimos y vivimos también influye en cómo experimentamos nuestro ciclo.
             </p>
             <a class="button" href="#conexiones">
               <span>Explora las conexiones</span>
             </a>
           </div>
         </section>
-        <figure class="externos-home__graphic">
+        <figure class="externos-home__graphic" id="conexiones">
           <img
             src="../img/externos/homeexternos.svg"
             alt="Diagrama con los factores externos del ciclo menstrual"
