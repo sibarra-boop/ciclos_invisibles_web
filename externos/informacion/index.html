@@ -10,6 +10,7 @@
     <title>Información y cuidados | Ciclos Invisibles</title>
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="stylesheet" href="/css/externos.css" />
+    <link rel="stylesheet" href="/css/ovulacion.css" />
   </head>
   <body class="informacion-page">
     <div class="page-shell">
@@ -36,10 +37,12 @@
           </div>
 
           <figure class="stress-diagram">
-            <img
-              src="/img/externos/info.svg"
-              alt="Diagrama de herramientas de cuidado: infórmate, cuida tu cuerpo, atiende señales, descansa, busca apoyo y prácticas cotidianas."
-            />
+            <object
+              data="/img/externos/info.svg"
+              type="image/svg+xml"
+              role="img"
+              aria-label="Diagrama de herramientas de cuidado: infórmate, cuida tu cuerpo, atiende señales, descansa, busca apoyo y prácticas cotidianas."
+            ></object>
           </figure>
         </section>
 
@@ -118,8 +121,10 @@
               </li>
             </ol>
           </nav>
-          <a class="button external-relations-button" href="../#conexiones">
-            <span>Explora más relaciones</span>
+          <a class="ovulation__explore external-relations-button" href="../../index.html">
+            <span class="ovulation__explore-blob" style="--explore-mask: url('../../img/internos/ovulacion_internos_ex.svg')" aria-hidden="true"></span>
+            <span>Explora<br />más relaciones</span>
+            <span class="ovulation__arrow" aria-hidden="true">→</span>
           </a>
         </section>
       </main>

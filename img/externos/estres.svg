@@ -191,14 +191,62 @@
       .cls-41 {
         letter-spacing: 0em;
       }
+
+      #estres-blob-1,
+      #estres-blob-2,
+      #estres-blob-3,
+      #estres-blob-4,
+      #estres-blob-5 {
+        transform-box: fill-box;
+        transform-origin: center;
+        transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1);
+      }
+
+      svg:hover #estres-blob-1 {
+        transform: translate(8px, -4px) scale(1.08);
+      }
+
+      svg:hover #estres-blob-2 {
+        transform: translate(8px, 12px) scale(1.05);
+      }
+
+      svg:hover #estres-blob-3 {
+        transform: translate(-3px, 4px) scale(1.08);
+      }
+
+      svg:hover #estres-blob-4 {
+        transform: translate(-4px, -8px) scale(1.05);
+      }
+
+      svg:hover #estres-blob-5 {
+        transform: translate(3px, -6px) scale(1.08);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #estres-blob-1,
+        #estres-blob-2,
+        #estres-blob-3,
+        #estres-blob-4,
+        #estres-blob-5 {
+          transition: none;
+        }
+      }
     </style>
     <linearGradient id="linear-gradient" x1="-2665.94" y1="-1217.23" x2="-2664.85" y2="-1218.31" gradientTransform="translate(571765.9206 -281130.5934) scale(214.4501 -231.0114)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#e9a694" stop-opacity=".4"/>
-      <stop offset="1" stop-color="#a2b48a" stop-opacity=".17"/>
+      <stop offset="0" stop-color="#e9a694" stop-opacity=".4">
+        <animate attributeName="stop-color" dur="9s" values="#e9a694;#ffd0a5;#e9a694" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#a2b48a" stop-opacity=".17">
+        <animate attributeName="stop-color" dur="9s" values="#a2b48a;#d7ecc4;#a2b48a" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
     <linearGradient id="linear-gradient-2" x1="-2669.24" y1="-1215.69" x2="-2668.15" y2="-1216.78" gradientTransform="translate(851309.3044 -352100.8534) scale(318.8293 -289.6351)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#bca7ce" stop-opacity=".3"/>
-      <stop offset="1" stop-color="#8fb3a1" stop-opacity=".2"/>
+      <stop offset="0" stop-color="#bca7ce" stop-opacity=".3">
+        <animate attributeName="stop-color" begin="1s" dur="9s" values="#bca7ce;#eab0d7;#bca7ce" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#8fb3a1" stop-opacity=".2">
+        <animate attributeName="stop-color" begin="1s" dur="9s" values="#8fb3a1;#f4ea94;#8fb3a1" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
     <linearGradient id="linear-gradient-3" x1="-2668.72" y1="-1218.39" x2="-2667.63" y2="-1219.48" gradientTransform="translate(790551.802 -243328.7753) scale(296.153 -199.8384)" xlink:href="#linear-gradient"/>
     <linearGradient id="linear-gradient-4" x1="-2666.53" y1="-1217.58" x2="-2665.44" y2="-1218.67" gradientTransform="translate(616641.1357 -269300.2722) scale(231.0815 -221.3335)" xlink:href="#linear-gradient-2"/>
@@ -233,32 +281,120 @@
       <stop offset="1" stop-color="#b5a1da" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <path class="cls-15" d="M63.55,158.26c14.12-94.47,96.64-119.44,162.88-79.27,65.15,41.27,79.27,119.45,47.78,186.77-44.52,67.32-152.02,54.29-193.28-1.09C57.04,231.01,51.61,186.49,63.55,158.26Z"/>
-  <path class="cls-11" d="M293.75,94.19C367.59-6.79,493.55-14.39,569.56,62.71c72.75,79.26,61.89,201.96-4.35,244.31-81.44,44.52-188.93,1.09-245.4-56.46C273.12,200.61,256.83,150.66,293.75,94.19Z"/>
-  <path class="cls-10" d="M212.31,211.47c52.12-68.41,173.74-71.67,250.83-20.64,77.1,49.95,66.24,138.99,17.38,161.8-90.13,46.69-188.94,4.34-246.49-42.35C197.11,278.79,185.17,248.38,212.31,211.47Z"/>
-  <path class="cls-9" d="M454.46,250.56c54.29-76.01,155.27-74.93,217.16-9.78,65.16,72.76,26.07,161.79-40.17,185.68C542.41,456.87,447.94,378.69,454.46,250.56Z"/>
-  <path class="cls-8" d="M133.05,284.22c42.34-66.24,117.27-64.07,168.3-21.72,53.21,51.04,47.78,122.7-15.2,143.33C202.54,431.89,105.9,384.12,133.05,284.22Z"/>
+  <path id="estres-blob-1" class="cls-15" d="M63.55,158.26c14.12-94.47,96.64-119.44,162.88-79.27,65.15,41.27,79.27,119.45,47.78,186.77-44.52,67.32-152.02,54.29-193.28-1.09C57.04,231.01,51.61,186.49,63.55,158.26Z">
+    <animate
+      attributeName="d"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M63.55,158.26c14.12-94.47,96.64-119.44,162.88-79.27,65.15,41.27,79.27,119.45,47.78,186.77-44.52,67.32-152.02,54.29-193.28-1.09C57.04,231.01,51.61,186.49,63.55,158.26Z;
+        M63.55,158.26c32.12-74.47,111.64-139.44,162.88-79.27,47.15,61.27,95.27,99.45,47.78,186.77-64.52,41.32-126.02,84.29-193.28-1.09C73.04,251.01,39.61,196.49,63.55,158.26Z;
+        M63.55,158.26c14.12-94.47,96.64-119.44,162.88-79.27,65.15,41.27,79.27,119.45,47.78,186.77-44.52,67.32-152.02,54.29-193.28-1.09C57.04,231.01,51.61,186.49,63.55,158.26Z"
+    />
+  </path>
+  <path id="estres-blob-2" class="cls-11" d="M293.75,94.19C367.59-6.79,493.55-14.39,569.56,62.71c72.75,79.26,61.89,201.96-4.35,244.31-81.44,44.52-188.93,1.09-245.4-56.46C273.12,200.61,256.83,150.66,293.75,94.19Z">
+    <animate
+      attributeName="d"
+      begin="1s"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M293.75,94.19C367.59-6.79,493.55-14.39,569.56,62.71c72.75,79.26,61.89,201.96-4.35,244.31-81.44,44.52-188.93,1.09-245.4-56.46C273.12,200.61,256.83,150.66,293.75,94.19Z;
+        M293.75,94.19C385.59,14.21,473.55,-28.39,569.56,62.71c48.75,60.26,81.89,220.96-4.35,244.31-61.44,30.52-218.93,22.09-245.4-56.46C253.12,220.61,281.83,135.66,293.75,94.19Z;
+        M293.75,94.19C367.59-6.79,493.55-14.39,569.56,62.71c72.75,79.26,61.89,201.96-4.35,244.31-81.44,44.52-188.93,1.09-245.4-56.46C273.12,200.61,256.83,150.66,293.75,94.19Z"
+    />
+  </path>
+  <path id="estres-blob-3" class="cls-10" d="M212.31,211.47c52.12-68.41,173.74-71.67,250.83-20.64,77.1,49.95,66.24,138.99,17.38,161.8-90.13,46.69-188.94,4.34-246.49-42.35C197.11,278.79,185.17,248.38,212.31,211.47Z">
+    <animate
+      attributeName="d"
+      begin="2s"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M212.31,211.47c52.12-68.41,173.74-71.67,250.83-20.64,77.1,49.95,66.24,138.99,17.38,161.8-90.13,46.69-188.94,4.34-246.49-42.35C197.11,278.79,185.17,248.38,212.31,211.47Z;
+        M212.31,211.47c72.12-50.41,153.74-91.67,250.83-20.64,57.1,65.95,86.24,118.99,17.38,161.8-70.13,68.69-208.94,22.34-246.49-42.35C177.11,300.79,205.17,228.38,212.31,211.47Z;
+        M212.31,211.47c52.12-68.41,173.74-71.67,250.83-20.64,77.1,49.95,66.24,138.99,17.38,161.8-90.13,46.69-188.94,4.34-246.49-42.35C197.11,278.79,185.17,248.38,212.31,211.47Z"
+    />
+  </path>
+  <path id="estres-blob-4" class="cls-9" d="M454.46,250.56c54.29-76.01,155.27-74.93,217.16-9.78,65.16,72.76,26.07,161.79-40.17,185.68C542.41,456.87,447.94,378.69,454.46,250.56Z">
+    <animate
+      attributeName="d"
+      begin="3s"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M454.46,250.56c54.29-76.01,155.27-74.93,217.16-9.78,65.16,72.76,26.07,161.79-40.17,185.68C542.41,456.87,447.94,378.69,454.46,250.56Z;
+        M454.46,250.56c72.29-58.01,135.27-94.93,217.16-9.78,45.16,82.76,46.07,141.79-40.17,185.68C562.41,436.87,427.94,398.69,454.46,250.56Z;
+        M454.46,250.56c54.29-76.01,155.27-74.93,217.16-9.78,65.16,72.76,26.07,161.79-40.17,185.68C542.41,456.87,447.94,378.69,454.46,250.56Z"
+    />
+  </path>
+  <path id="estres-blob-5" class="cls-8" d="M133.05,284.22c42.34-66.24,117.27-64.07,168.3-21.72,53.21,51.04,47.78,122.7-15.2,143.33C202.54,431.89,105.9,384.12,133.05,284.22Z">
+    <animate
+      attributeName="d"
+      begin="4s"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M133.05,284.22c42.34-66.24,117.27-64.07,168.3-21.72,53.21,51.04,47.78,122.7-15.2,143.33C202.54,431.89,105.9,384.12,133.05,284.22Z;
+        M133.05,284.22c60.34-48.24,99.27-84.07,168.3-21.72,35.21,67.04,67.78,102.7-15.2,143.33C222.54,411.89,85.9,404.12,133.05,284.22Z;
+        M133.05,284.22c42.34-66.24,117.27-64.07,168.3-21.72,53.21,51.04,47.78,122.7-15.2,143.33C202.54,431.89,105.9,384.12,133.05,284.22Z"
+    />
+  </path>
   <ellipse class="cls-17" cx="395.82" cy="241.87" rx="249.74" ry="188.94"/>
-  <path class="cls-21" d="M.57,266.84c26.06-90.12,108.59-106.41,190.03-127.04,70.58-15.2,85.78,119.44,163.96,94.47,79.27-28.23,105.33,61.89,170.48,89.04,67.32,44.52,119.44-23.89,197.62-111.84"/>
-  <path class="cls-20" d="M134.13,370c106.42,33.66,168.31-34.75,220.43-135.73,41.26-84.7,48.86-157.45,166.13-146.59,97.73,2.17,180.25,51.03,201.97,123.79"/>
+  <path id="white-path-main" class="cls-21" d="M.57,266.84c26.06-90.12,108.59-106.41,190.03-127.04,70.58-15.2,85.78,119.44,163.96,94.47,79.27-28.23,105.33,61.89,170.48,89.04,67.32,44.52,119.44-23.89,197.62-111.84"/>
+  <path id="white-path-secondary" class="cls-20" d="M134.13,370c106.42,33.66,168.31-34.75,220.43-135.73,41.26-84.7,48.86-157.45,166.13-146.59,97.73,2.17,180.25,51.03,201.97,123.79"/>
   <path class="cls-19" d="M190.6,139.8c80.35,52.12,103.15,52.12,163.96,94.47,57.55,36.92,112.93-40.18,166.13-146.59"/>
   <path class="cls-18" d="M134.13,370c79.27-74.92,152.02-61.89,220.43-135.73,97.72-93.38,204.14-61.89,279.06,92.3"/>
   <circle class="cls-13" cx="354.56" cy="234.27" r="68.41"/>
   <circle class="cls-7" cx="725.24" cy="208.45" r="48.86"/>
-  <circle class="cls-12" cx="724.45" cy="211.67" r="7.45"/>
+  <circle class="cls-12" cx="0" cy="0" r="7.45">
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
+      <mpath xlink:href="#white-path-main"/>
+    </animateMotion>
+  </circle>
   <circle class="cls-6" cx="627.66" cy="312.66" r="54.29"/>
-  <circle class="cls-14" cx="627.64" cy="314.14" r="7.3"/>
+  <circle class="cls-14" cx="0" cy="0" r="7.3">
+    <animateMotion begin="2s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
+      <mpath xlink:href="#white-path-main"/>
+    </animateMotion>
+  </circle>
   <circle class="cls-5" cx="134.13" cy="370" r="59.72"/>
-  <circle class="cls-1" cx="135.83" cy="370.42" r="6.31"/>
+  <circle class="cls-1" cx="0" cy="0" r="6.31">
+    <animateMotion dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
+      <mpath xlink:href="#white-path-secondary"/>
+    </animateMotion>
+  </circle>
   <text class="cls-22" transform="translate(686.56 270.05)"><tspan class="cls-28" x="0" y="0">T</tspan><tspan x="8.45" y="0">e</tspan><tspan class="cls-33" x="18.11" y="0">n</tspan><tspan class="cls-23" x="28.46" y="0">sión o dolor</tspan></text>
   <text class="cls-22" transform="translate(614.89 367.58)"><tspan class="cls-37" x="0" y="0">M</tspan><tspan x="15.89" y="0">enor ene</tspan><tspan class="cls-34" x="87.07" y="0">r</tspan><tspan class="cls-27" x="93.35" y="0">g</tspan><tspan class="cls-31" x="103.81" y="0">í</tspan><tspan x="108.08" y="0">a</tspan></text>
   <text class="cls-22" transform="translate(73.71 429.47)"><tspan x="0" y="0">A</tspan><tspan class="cls-39" x="12.18" y="0">l</tspan><tspan class="cls-36" x="16.63" y="0">t</tspan><tspan x="22.39" y="0">e</tspan><tspan class="cls-29" x="32.04" y="0">r</tspan><tspan x="38.23" y="0">a</tspan><tspan class="cls-41" x="47.99" y="0">c</tspan><tspan x="57.48" y="0">ion</tspan><tspan class="cls-41" x="82.46" y="0">e</tspan><tspan class="cls-23" x="92.26" y="0">s d</tspan><tspan class="cls-25" x="116.2" y="0">e</tspan><tspan x="125.91" y="0">l </tspan><tspan class="cls-35" x="134.95" y="0">s</tspan><tspan x="143.5" y="0">ueño</tspan></text>
   <circle class="cls-4" cx="185.73" cy="142.26" r="90"/>
-  <ellipse class="cls-16" cx="185.18" cy="140.61" rx="6.65" ry="7.01"/>
+  <ellipse class="cls-16" cx="0" cy="0" rx="6.65" ry="7.01">
+    <animateMotion begin="3s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
+      <mpath xlink:href="#white-path-main"/>
+    </animateMotion>
+  </ellipse>
   <text class="cls-22" transform="translate(155.89 105.19)"><tspan class="cls-30" x="0" y="0">M</tspan><tspan class="cls-32" x="15.73" y="0">a</tspan><tspan x="25.38" y="0">yor </tspan><tspan class="cls-25" x="55.58" y="0">s</tspan><tspan x="64.37" y="0">e</tspan><tspan class="cls-33" x="74.02" y="0">n</tspan><tspan class="cls-23" x="84.38" y="0">si</tspan><tspan class="cls-24" x="97.48" y="0">b</tspan><tspan x="108.08" y="0">ili</tspan><tspan class="cls-32" x="121.2" y="0">d</tspan><tspan x="131.63" y="0">ad</tspan></text>
   <circle class="cls-3" cx="353.35" cy="232.27" r="90"/>
-  <circle class="cls-16" cx="354.64" cy="232.35" r="6.7"/>
+  <circle class="cls-16" cx="0" cy="0" r="6.7">
+    <animateMotion begin="4s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
+      <mpath xlink:href="#white-path-secondary"/>
+    </animateMotion>
+  </circle>
   <circle class="cls-2" cx="515.82" cy="90" r="90"/>
-  <circle class="cls-26" cx="514.82" cy="88.3" r="7.16"/>
+  <circle class="cls-26" cx="0" cy="0" r="7.16">
+    <animateMotion begin="6s" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;1" keyPoints="0;1;0">
+      <mpath xlink:href="#white-path-secondary"/>
+    </animateMotion>
+  </circle>
   <text class="cls-22" transform="translate(506.06 57.69)"><tspan class="cls-38" x="0" y="0">C</tspan><tspan x="12.61" y="0">am</tspan><tspan class="cls-24" x="37.99" y="0">b</tspan><tspan class="cls-23" x="48.58" y="0">i</tspan><tspan class="cls-40" x="52.96" y="0">o</tspan><tspan class="cls-23" x="63.26" y="0">s en </tspan><tspan class="cls-25" x="101.43" y="0">e</tspan><tspan x="111.14" y="0">l ánimo</tspan></text>
 </svg>

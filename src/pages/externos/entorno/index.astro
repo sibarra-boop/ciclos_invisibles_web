@@ -1,6 +1,7 @@
 ---
 import { assetUrl, inlineSvg } from "../../../lib/assets";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import "../../../../css/ovulacion.css";
 ---
 
 <BaseLayout
@@ -103,8 +104,14 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
           </li>
         </ol>
       </nav>
-      <a class="button external-relations-button" href="../#conexiones">
-        <span>Explora más relaciones</span>
+      <a class="ovulation__explore external-relations-button" href="/">
+        <span
+          class="ovulation__explore-blob"
+          style={`--explore-mask: url("${assetUrl("/img/internos/ovulacion_internos_ex.svg")}")`}
+          aria-hidden="true"
+        ></span>
+        <span>Explora<br />más relaciones</span>
+        <span class="ovulation__arrow" aria-hidden="true">→</span>
       </a>
     </section>
   </main>

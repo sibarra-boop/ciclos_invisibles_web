@@ -13,6 +13,11 @@
         font-family: 'Ciclos', serif;
         font-size: 22px;
         font-weight: 700;
+        transition: fill 300ms ease;
+      }
+
+      svg:hover .cls-1 {
+        fill: #e6e878;
       }
 
       .cls-1, .cls-2, .cls-3, .cls-4 {
@@ -280,26 +285,80 @@
         letter-spacing: 0em;
       }
 
+      #forma-folicular,
+      #forma-ovulacion,
+      #forma-lutea,
+      #forma-menstrual {
+        transform-box: fill-box;
+        transform-origin: center;
+        transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1);
+      }
+
+      svg:hover #forma-folicular {
+        transform: translate(14px, -3px) scale(1.08);
+      }
+
+      svg:hover #forma-ovulacion {
+        transform: translate(3px, -5px) scale(1.08);
+      }
+
+      svg:hover #forma-lutea {
+        transform: translate(-4px, -10px) scale(1.08);
+      }
+
+      svg:hover #forma-menstrual {
+        transform: translate(-14px, -7px) scale(1.08);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #forma-folicular,
+        #forma-ovulacion,
+        #forma-lutea,
+        #forma-menstrual {
+          transition: none;
+        }
+
+        .cls-1 {
+          transition: none;
+        }
+      }
+
       .cls-4 {
         font-family: 'Ciclos', serif;
         font-size: 20px;
       }
     </style>
     <radialGradient id="radial-gradient" cx="-2377.5" cy="-1682.39" fx="-2377.5" fy="-1682.39" r=".5" gradientTransform="translate(710862.768 -575667.1004) scale(298.9315 -342.3265)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#fbdfd0" stop-opacity=".37"/>
-      <stop offset="1" stop-color="#fbdfd0" stop-opacity=".1"/>
+      <stop offset="0" stop-color="#fbdfd0" stop-opacity=".37">
+        <animate attributeName="stop-color" dur="10s" values="#fbdfd0;#f16437;#f6f3ec;#fbdfd0" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#fbdfd0" stop-opacity=".1">
+        <animate attributeName="stop-color" dur="10s" values="#fbdfd0;#f16437;#f6f3ec;#fbdfd0" repeatCount="indefinite"/>
+      </stop>
     </radialGradient>
     <radialGradient id="radial-gradient-2" cx="-2378.88" cy="-1681.23" fx="-2378.88" fy="-1681.23" r=".5" gradientTransform="translate(901212.3361 -696428.5183) scale(378.6709 -414.3771)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#e6e878" stop-opacity=".42"/>
-      <stop offset="1" stop-color="#e6e878" stop-opacity=".16"/>
+      <stop offset="0" stop-color="#e6e878" stop-opacity=".42">
+        <animate attributeName="stop-color" begin="1s" dur="10s" values="#e6e878;#f16437;#fbdfd0;#e6e878" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#e6e878" stop-opacity=".16">
+        <animate attributeName="stop-color" begin="1s" dur="10s" values="#e6e878;#f16437;#fbdfd0;#e6e878" repeatCount="indefinite"/>
+      </stop>
     </radialGradient>
     <radialGradient id="radial-gradient-3" cx="-2377.88" cy="-1682.05" fx="-2377.88" fy="-1682.05" r=".5" gradientTransform="translate(754443.7488 -606335.3518) scale(317.002 -360.6367)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#f6f3ec" stop-opacity=".42"/>
-      <stop offset="1" stop-color="#f6f3ec" stop-opacity=".13"/>
+      <stop offset="0" stop-color="#f6f3ec" stop-opacity=".42">
+        <animate attributeName="stop-color" begin="2s" dur="10s" values="#f6f3ec;#aeaad9;#354d34;#f6f3ec" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#f6f3ec" stop-opacity=".13">
+        <animate attributeName="stop-color" begin="2s" dur="10s" values="#f6f3ec;#aeaad9;#354d34;#f6f3ec" repeatCount="indefinite"/>
+      </stop>
     </radialGradient>
     <radialGradient id="radial-gradient-4" cx="-2378.09" cy="-1681.49" fx="-2378.09" fy="-1681.49" r=".5" gradientTransform="translate(781915.1903 -664763.084) scale(328.4255 -395.4857)" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#aeaad9" stop-opacity=".42"/>
-      <stop offset="1" stop-color="#aeaad9" stop-opacity=".16"/>
+      <stop offset="0" stop-color="#aeaad9" stop-opacity=".42">
+        <animate attributeName="stop-color" begin="3s" dur="10s" values="#aeaad9;#f16437;#e6e878;#aeaad9" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#aeaad9" stop-opacity=".16">
+        <animate attributeName="stop-color" begin="3s" dur="10s" values="#aeaad9;#f16437;#e6e878;#aeaad9" repeatCount="indefinite"/>
+      </stop>
     </radialGradient>
     <radialGradient id="radial-gradient-5" cx="-2373.16" cy="-1688.39" fx="-2373.16" fy="-1688.39" r=".5" gradientTransform="translate(427316.8425 -303753.6228) scale(180 -180)" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#fbdfd0" stop-opacity=".96"/>
@@ -326,10 +385,61 @@
       <stop offset="1" stop-color="#aeaad9" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <path id="forma-folicular" class="cls-14" d="M3.68,222c13-84,87-144,155-133,76,4,128,69,143,166,8,81-36,150-114,171C97.68,448,7.68,377,3.68,282V222Z"/>
-  <path id="forma-ovulacion" class="cls-13" d="M209.68,215c20-101,96-187,186-187,104-1,162,97,187,206,24,106-48,202-168,208C287.68,449,197.68,358,209.68,215Z"/>
-  <path id="forma-lutea" class="cls-12" d="M495.68,233c30-95,85-146,152-139,75,3,144,87,160,176,19,100-40,175-141,184C557.68,455,482.68,363,495.68,233Z"/>
-  <path id="forma-menstrual" class="cls-10" d="M727.68,223c15-107,87-180,161-177,80,3,152,80,164,186,10,102-55,188-141,207C794.68,458,709.68,362,727.68,223Z"/>
+  <path id="forma-folicular" class="cls-14" d="M3.68,222c13-84,87-144,155-133,76,4,128,69,143,166,8,81-36,150-114,171C97.68,448,7.68,377,3.68,282V222Z">
+    <animate
+      attributeName="d"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M3.68,222c13-84,87-144,155-133,76,4,128,69,143,166,8,81-36,150-114,171C97.68,448,7.68,377,3.68,282V222Z;
+        M3.68,222c32-48,112-165,155-133,54-20,102,92,143,166,28,65-24,174-114,171C116.68,438,24.68,386,3.68,282V222Z;
+        M3.68,222c13-84,87-144,155-133,76,4,128,69,143,166,8,81-36,150-114,171C97.68,448,7.68,377,3.68,282V222Z"
+    />
+  </path>
+  <path id="forma-ovulacion" class="cls-13" d="M209.68,215c20-101,96-187,186-187,104-1,162,97,187,206,24,106-48,202-168,208C287.68,449,197.68,358,209.68,215Z">
+    <animate
+      attributeName="d"
+      begin="1s"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M209.68,215c20-101,96-187,186-187,104-1,162,97,187,206,24,106-48,202-168,208C287.68,449,197.68,358,209.68,215Z;
+        M209.68,215c48-70,125-160,186-187,72-24,180,118,187,206,48,90-30,220-168,208C318.68,429,183.68,376,209.68,215Z;
+        M209.68,215c20-101,96-187,186-187,104-1,162,97,187,206,24,106-48,202-168,208C287.68,449,197.68,358,209.68,215Z"
+    />
+  </path>
+  <path id="forma-lutea" class="cls-12" d="M495.68,233c30-95,85-146,152-139,75,3,144,87,160,176,19,100-40,175-141,184C557.68,455,482.68,363,495.68,233Z">
+    <animate
+      attributeName="d"
+      begin="2s"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M495.68,233c30-95,85-146,152-139,75,3,144,87,160,176,19,100-40,175-141,184C557.68,455,482.68,363,495.68,233Z;
+        M495.68,233c55-113,112-121,152-139,52-18,174,108,160,176,42,76-62,190-141,184C588.68,437,494.68,380,495.68,233Z;
+        M495.68,233c30-95,85-146,152-139,75,3,144,87,160,176,19,100-40,175-141,184C557.68,455,482.68,363,495.68,233Z"
+    />
+  </path>
+  <path id="forma-menstrual" class="cls-10" d="M727.68,223c15-107,87-180,161-177,80,3,152,80,164,186,10,102-55,188-141,207C794.68,458,709.68,362,727.68,223Z">
+    <animate
+      attributeName="d"
+      begin="3s"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M727.68,223c15-107,87-180,161-177,80,3,152,80,164,186,10,102-55,188-141,207C794.68,458,709.68,362,727.68,223Z;
+        M727.68,223c42-83,115-157,161-177,55-22,175,112,164,186,42,75-68,204-141,207C827.68,436,732.68,388,727.68,223Z;
+        M727.68,223c15-107,87-180,161-177,80,3,152,80,164,186,10,102-55,188-141,207C794.68,458,709.68,362,727.68,223Z"
+    />
+  </path>
   <circle class="cls-9" cx="148.68" cy="156" r="90"/>
   <circle class="cls-8" cx="397.68" cy="90" r="90"/>
   <circle class="cls-7" cx="649.68" cy="163" r="90"/>

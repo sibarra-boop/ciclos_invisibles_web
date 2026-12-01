@@ -10,6 +10,7 @@
     <title>Autopercepción | Ciclos Invisibles</title>
     <link rel="stylesheet" href="/css/style.css" />
     <link rel="stylesheet" href="/css/externos.css" />
+    <link rel="stylesheet" href="/css/ovulacion.css" />
   </head>
   <body class="autopercepcion-page">
     <div class="page-shell">
@@ -36,10 +37,12 @@
           </div>
 
           <figure class="stress-diagram">
-            <img
-              src="/img/externos/autopercepcion.svg"
-              alt="Diagrama sobre autopercepción con confianza, imagen corporal, autocrítica y relación con el cambio."
-            />
+            <object
+              data="/img/externos/autopercepcion.svg"
+              type="image/svg+xml"
+              role="img"
+              aria-label="Diagrama sobre autopercepción con confianza, imagen corporal, autocrítica y relación con el cambio."
+            ></object>
           </figure>
         </section>
 
@@ -118,8 +121,10 @@
               </li>
             </ol>
           </nav>
-          <a class="button external-relations-button" href="../#conexiones">
-            <span>Explora más relaciones</span>
+          <a class="ovulation__explore external-relations-button" href="../../index.html">
+            <span class="ovulation__explore-blob" style="--explore-mask: url('../../img/internos/ovulacion_internos_ex.svg')" aria-hidden="true"></span>
+            <span>Explora<br />más relaciones</span>
+            <span class="ovulation__arrow" aria-hidden="true">→</span>
           </a>
         </section>
       </main>
