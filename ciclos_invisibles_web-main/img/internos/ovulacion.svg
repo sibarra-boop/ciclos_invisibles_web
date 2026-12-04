@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 791.07 444.57">
+  <defs>
+    <style>
+      @font-face {
+        font-family: 'Ciclos';
+        src: url('../../fonts/Ciclos.woff2') format('woff2'),
+             url('../../fonts/Ciclos.ttf') format('truetype');
+      }
+
+      .cls-1 {
+        stroke-width: 1.25px;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #f8f2dd;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke-width: 1.25px;
+      }
+
+      .cls-3 {
+        opacity: .8;
+        stroke: #f7f2e7;
+        stroke-dasharray: 2.4 6;
+        stroke-width: 1.2px;
+      }
+
+      .cls-3, .cls-7, .cls-4, .cls-8, .cls-6 {
+        isolation: isolate;
+      }
+
+      .cls-9 {
+        fill: url(#radial-gradient-2);
+      }
+
+      .cls-7, .cls-8, .cls-10 {
+        fill: #f7f1e8;
+        font-size: 16px;
+        font-family: 'Ciclos';
+      }
+
+      .cls-11 {
+        fill: url(#radial-gradient);
+      }
+
+      .cls-4 {
+        opacity: .22;
+        stroke: #f7f3dd;
+        stroke-width: 12px;
+      }
+
+      .cls-12 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-13 {
+        letter-spacing: 0em;
+      }
+
+      .cls-14 {
+        letter-spacing: 0em;
+      }
+
+      .cls-15 {
+        letter-spacing: 0em;
+      }
+
+      .cls-16 {
+        letter-spacing: 0em;
+      }
+
+      .cls-5 {
+        stroke: #ece7d8;
+        stroke-width: 1.1px;
+      }
+
+      .cls-17 {
+        letter-spacing: 0em;
+      }
+
+      .cls-18 {
+        opacity: .83;
+      }
+
+      .cls-19 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-20 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-21 {
+        letter-spacing: 0em;
+      }
+
+      .cls-22 {
+        letter-spacing: 0em;
+      }
+
+      .cls-23 {
+        letter-spacing: 0em;
+      }
+
+      .cls-24 {
+        letter-spacing: 0em;
+      }
+
+      .cls-25 {
+        letter-spacing: 0em;
+      }
+
+      .cls-26 {
+        letter-spacing: 0em;
+      }
+
+      .cls-27 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-28 {
+        letter-spacing: 0em;
+      }
+
+      .cls-29 {
+        letter-spacing: 0em;
+      }
+
+      .cls-30 {
+        letter-spacing: 0em;
+      }
+
+      .cls-31 {
+        letter-spacing: 0em;
+      }
+
+      .cls-32 {
+        letter-spacing: 0em;
+      }
+
+      .cls-33 {
+        fill: rgba(233, 226, 157, .58);
+        stroke: #f6eecd;
+        stroke-width: 1.4px;
+      }
+
+      .cls-6 {
+        opacity: .94;
+        stroke: #f8f3dd;
+        stroke-width: 2.5px;
+      }
+
+      .cls-34 {
+        letter-spacing: 0em;
+      }
+
+      .cls-35 {
+        letter-spacing: 0em;
+      }
+
+      .cls-36 {
+        letter-spacing: 0em;
+      }
+
+      .phase-blob {
+        animation: internal-blob-breathe 5.8s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+
+      @keyframes internal-blob-breathe {
+        0%, 100% {
+          transform: scale(1);
+        }
+
+        50% {
+          transform: scale(1.04, 1.06);
+        }
+      }
+
+      text,
+      .info-annotation {
+        animation: internal-info-cycle 8s ease-in-out infinite;
+      }
+
+      @keyframes internal-info-cycle {
+        0%, 38% {
+          opacity: 1;
+        }
+
+        48%, 72% {
+          opacity: 0;
+        }
+
+        82%, 100% {
+          opacity: 1;
+        }
+      }
+
+      svg:hover text,
+      svg:hover .info-annotation {
+        animation: none;
+        opacity: 1;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .phase-blob {
+          animation: none;
+        }
+
+        text,
+        .info-annotation {
+          animation: none;
+        }
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="-1952.81" y1="-283.55" x2="-1952.05" y2="-284.31" gradientTransform="translate(955140.3366 -117523.8106) scale(489.0886 -414.9413)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bfd195" stop-opacity=".57"/>
+      <stop offset=".35" stop-color="#a3c7ac" stop-opacity=".34"/>
+      <stop offset=".66" stop-color="#c3b3d4" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#e2dd8a" stop-opacity=".58"/>
+    </linearGradient>
+    <radialGradient id="radial-gradient" cx="-1943.2" cy="-288.46" fx="-1943.2" fy="-288.46" r=".5" gradientTransform="translate(229765.3222 -33830.4326) scale(118 -118)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8f0a0" stop-opacity=".9"/>
+      <stop offset=".35" stop-color="#e0dd88" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#dfe188" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="-1937.95" cy="-290.78" fx="-1937.95" fy="-290.78" r=".5" gradientTransform="translate(171005.8293 -25380.458) scale(88 -88)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d9c2dc" stop-opacity=".8"/>
+      <stop offset=".35" stop-color="#ad92bd" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#ad92bd" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <text class="cls-7" transform="translate(126.86 13.57)">
+    <tspan class="cls-35" x="0" y="0">Estrógenos</tspan>
+    <tspan class="cls-35" x="0" y="19.2">Aumentan antes</tspan>
+    <tspan class="cls-35" x="0" y="38.4">de la ovulación.</tspan>
+  </text>
+  <text class="cls-8" transform="translate(559.05 22.46) scale(.95 1)"><tspan class="cls-21" x="0" y="0">LH</tspan></text>
+  <text class="cls-10" transform="translate(559.05 41.66)"><tspan class="cls-30" x="0" y="0">Su aumento desencadena</tspan></text>
+  <text class="cls-10" transform="translate(559.05 60.86)"><tspan class="cls-34" x="0" y="0">la liberación del óvulo.</tspan></text>
+  <text class="cls-7" transform="translate(743.52 270.91)"><tspan x="0" y="0">Óvulo</tspan></text>
+  <text class="cls-7" transform="translate(680.79 294.09)"><tspan x="0" y="0">Sale del ovario.</tspan></text>
+  <g id="diagrama-principal">
+    <path class="cls-12 phase-blob" d="M44.32,280.75c23.69-55.37,99.84-47.99,145.53-83.06,58.38-48.61,137.07-53.53,192.06-5.54,57.53,43.68,44.84,103.98,62.61,143.36,16.92,43.68-29.61,75.06-93.92,70.76-54.15-4.31-84.61-17.23-130.3-1.23-74.46,24-142.99-3.69-170.07-47.99-16.92-29.53-22.84-53.53-5.92-76.29Z"/>
+    <circle class="cls-3" cx="393.35" cy="249.97" r="194"/>
+    <path class="cls-4" d="M1.35,397.97c78-18,91-98,152-99,53-1,90,33,138,14,48-18,52-85,96-105,39-19,50,12,79,4"/>
+    <path class="cls-6" d="M1.35,397.97c78-18,91-98,152-99,53-1,90,33,138,14,48-18,52-85,96-105,39-19,50,12,79,4"/>
+    <g class="cls-18">
+      <ellipse class="cls-1" cx="241.96" cy="316.22" rx="10" ry="10.05" transform="translate(-5.56 4.33) rotate(-1.01)"/>
+      <ellipse class="cls-1" cx="241.96" cy="316.22" rx="7.3" ry="7.34" transform="translate(-5.56 4.33) rotate(-1.01)"/>
+      <circle class="cls-2" cx="279.07" cy="315.71" r="17"/>
+      <circle class="cls-2" cx="279.07" cy="315.71" r="12.41"/>
+      <circle class="cls-2" cx="320.11" cy="287.19" r="23"/>
+      <circle class="cls-2" cx="320.11" cy="287.19" r="16.79"/>
+      <circle class="cls-2" cx="356.29" cy="234.42" r="31"/>
+      <circle class="cls-2" cx="356.29" cy="234.42" r="22.63"/>
+      <circle class="cls-2" cx="464.68" cy="206.98" r="66"/>
+      <circle class="cls-2" cx="464.68" cy="206.98" r="48.18"/>
+    </g>
+    <circle class="cls-11" cx="467.35" cy="208.12" r="59"/>
+    <circle class="cls-33" cx="466.02" cy="208.12" r="25"/>
+    <circle class="cls-9" cx="466.2" cy="207.83" r="44"/>
+  </g>
+  <path class="cls-5 info-annotation" d="M504.23,209.93l226.64,54.92"/>
+  <path class="cls-5 info-annotation" d="M466.41,134.26l84.72-112.68"/>
+  <path class="cls-5 info-annotation" d="M246.8,50.36l95.41,143.12"/>
+</svg>

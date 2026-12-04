@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1061.35 454.01">
+  <defs>
+    <style>
+      @font-face {
+        font-family: 'Ciclos';
+        src: url('../../fonts/Ciclos.woff2') format('woff2');
+        font-weight: normal;
+        font-style: normal;
+      }
+
+      .cls-1 {
+        font-family: 'Ciclos', serif;
+        font-size: 22px;
+        font-weight: 700;
+        transition: fill 300ms ease;
+      }
+
+      svg:hover .cls-1 {
+        fill: #e6e878;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        isolation: isolate;
+      }
+
+      .cls-1, .cls-4 {
+        fill: #f6f3ec;
+      }
+
+      .cls-5 {
+        fill: #e6e878;
+      }
+
+      .cls-6 {
+        fill: #f6f3ec;
+      }
+
+      .cls-7 {
+        fill: url(#radial-gradient-7);
+      }
+
+      .cls-8 {
+        fill: url(#radial-gradient-6);
+      }
+
+      .cls-9 {
+        fill: url(#radial-gradient-5);
+      }
+
+      .cls-10 {
+        fill: url(#radial-gradient-4);
+      }
+
+      .cls-11 {
+        fill: url(#radial-gradient-8);
+      }
+
+      .cls-12 {
+        fill: url(#radial-gradient-3);
+      }
+
+      .cls-13 {
+        fill: url(#radial-gradient-2);
+      }
+
+      .cls-14 {
+        fill: url(#radial-gradient);
+      }
+
+      .cls-15 {
+        fill: #fbdfd0;
+      }
+
+      .cls-16 {
+        letter-spacing: 0em;
+      }
+
+      .cls-17 {
+        fill: #aeaad9;
+      }
+
+      .cls-18 {
+        letter-spacing: 0em;
+      }
+
+      .cls-19 {
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        opacity: .6;
+        stroke: #f6f3ec;
+        stroke-dasharray: 2 5;
+      }
+
+      .cls-20 {
+        letter-spacing: 0em;
+      }
+
+      .cls-21 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-22 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-23 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-24 {
+        letter-spacing: 0em;
+      }
+
+      .cls-25 {
+        letter-spacing: 0em;
+      }
+
+      .cls-3 {
+        fill: none;
+        opacity: .96;
+        stroke: #f6f3ec;
+        stroke-width: 1.65px;
+      }
+
+      .cls-26 {
+        letter-spacing: 0em;
+      }
+
+      .cls-27 {
+        letter-spacing: 0em;
+      }
+
+      .cls-28 {
+        letter-spacing: 0em;
+      }
+
+      .cls-29 {
+        letter-spacing: 0em;
+      }
+
+      .cls-30 {
+        letter-spacing: 0em;
+      }
+
+      .cls-31 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-32 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-33 {
+        letter-spacing: 0em;
+      }
+
+      .cls-34 {
+        letter-spacing: 0em;
+      }
+
+      .cls-35 {
+        letter-spacing: 0em;
+      }
+
+      .cls-36 {
+        letter-spacing: 0em;
+      }
+
+      .cls-37 {
+        letter-spacing: 0em;
+      }
+
+      .cls-38 {
+        letter-spacing: 0em;
+      }
+
+      .cls-39 {
+        letter-spacing: .09em;
+      }
+
+      .cls-40 {
+        letter-spacing: .1em;
+      }
+
+      .cls-41 {
+        letter-spacing: .1em;
+      }
+
+      .cls-42 {
+        letter-spacing: .09em;
+      }
+
+      .cls-43 {
+        letter-spacing: .08em;
+      }
+
+      .cls-44 {
+        letter-spacing: .09em;
+      }
+
+      .cls-45 {
+        letter-spacing: .09em;
+      }
+
+      .cls-46 {
+        letter-spacing: .09em;
+      }
+
+      .cls-47 {
+        letter-spacing: .08em;
+      }
+
+      .cls-48 {
+        letter-spacing: .08em;
+      }
+
+      .cls-49 {
+        letter-spacing: .08em;
+      }
+
+      .cls-50 {
+        letter-spacing: .09em;
+      }
+
+      .cls-51 {
+        letter-spacing: .09em;
+      }
+
+      .cls-52 {
+        letter-spacing: .07em;
+      }
+
+      .cls-53 {
+        letter-spacing: .08em;
+      }
+
+      .cls-54 {
+        letter-spacing: .03em;
+      }
+
+      .cls-55 {
+        letter-spacing: .01em;
+      }
+
+      .cls-56 {
+        letter-spacing: 0em;
+      }
+
+      .cls-57 {
+        letter-spacing: 0em;
+      }
+
+      .cls-58 {
+        letter-spacing: 0em;
+      }
+
+      .cls-59 {
+        letter-spacing: 0em;
+      }
+
+      .cls-60 {
+        letter-spacing: 0em;
+      }
+
+      .cls-61 {
+        letter-spacing: 0em;
+      }
+
+      .cls-62 {
+        letter-spacing: 0em;
+      }
+
+      .cls-63 {
+        letter-spacing: 0em;
+      }
+
+      .cls-64 {
+        letter-spacing: 0em;
+      }
+
+      .cls-65 {
+        letter-spacing: 0em;
+      }
+
+      #forma-folicular,
+      #forma-ovulacion,
+      #forma-lutea,
+      #forma-menstrual {
+        transform-box: fill-box;
+        transform-origin: center;
+        transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1);
+      }
+
+      svg:hover #forma-folicular {
+        transform: translate(14px, -3px) scale(1.08);
+      }
+
+      svg:hover #forma-ovulacion {
+        transform: translate(3px, -5px) scale(1.08);
+      }
+
+      svg:hover #forma-lutea {
+        transform: translate(-4px, -10px) scale(1.08);
+      }
+
+      svg:hover #forma-menstrual {
+        transform: translate(-14px, -7px) scale(1.08);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #forma-folicular,
+        #forma-ovulacion,
+        #forma-lutea,
+        #forma-menstrual {
+          transition: none;
+        }
+
+        .cls-1 {
+          transition: none;
+        }
+      }
+
+      .cls-4 {
+        font-family: 'Ciclos', serif;
+        font-size: 20px;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="-2377.5" cy="-1682.39" fx="-2377.5" fy="-1682.39" r=".5" gradientTransform="translate(710862.768 -575667.1004) scale(298.9315 -342.3265)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbdfd0" stop-opacity=".37">
+        <animate attributeName="stop-color" dur="10s" values="#fbdfd0;#f16437;#f6f3ec;#fbdfd0" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#fbdfd0" stop-opacity=".1">
+        <animate attributeName="stop-color" dur="10s" values="#fbdfd0;#f16437;#f6f3ec;#fbdfd0" repeatCount="indefinite"/>
+      </stop>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="-2378.88" cy="-1681.23" fx="-2378.88" fy="-1681.23" r=".5" gradientTransform="translate(901212.3361 -696428.5183) scale(378.6709 -414.3771)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e6e878" stop-opacity=".42">
+        <animate attributeName="stop-color" begin="1s" dur="10s" values="#e6e878;#f16437;#fbdfd0;#e6e878" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#e6e878" stop-opacity=".16">
+        <animate attributeName="stop-color" begin="1s" dur="10s" values="#e6e878;#f16437;#fbdfd0;#e6e878" repeatCount="indefinite"/>
+      </stop>
+    </radialGradient>
+    <radialGradient id="radial-gradient-3" cx="-2377.88" cy="-1682.05" fx="-2377.88" fy="-1682.05" r=".5" gradientTransform="translate(754443.7488 -606335.3518) scale(317.002 -360.6367)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6f3ec" stop-opacity=".42">
+        <animate attributeName="stop-color" begin="2s" dur="10s" values="#f6f3ec;#aeaad9;#354d34;#f6f3ec" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#f6f3ec" stop-opacity=".13">
+        <animate attributeName="stop-color" begin="2s" dur="10s" values="#f6f3ec;#aeaad9;#354d34;#f6f3ec" repeatCount="indefinite"/>
+      </stop>
+    </radialGradient>
+    <radialGradient id="radial-gradient-4" cx="-2378.09" cy="-1681.49" fx="-2378.09" fy="-1681.49" r=".5" gradientTransform="translate(781915.1903 -664763.084) scale(328.4255 -395.4857)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#aeaad9" stop-opacity=".42">
+        <animate attributeName="stop-color" begin="3s" dur="10s" values="#aeaad9;#f16437;#e6e878;#aeaad9" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#aeaad9" stop-opacity=".16">
+        <animate attributeName="stop-color" begin="3s" dur="10s" values="#aeaad9;#f16437;#e6e878;#aeaad9" repeatCount="indefinite"/>
+      </stop>
+    </radialGradient>
+    <radialGradient id="radial-gradient-5" cx="-2373.16" cy="-1688.39" fx="-2373.16" fy="-1688.39" r=".5" gradientTransform="translate(427316.8425 -303753.6228) scale(180 -180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbdfd0" stop-opacity=".96"/>
+      <stop offset=".16" stop-color="#fbdfd0" stop-opacity=".75"/>
+      <stop offset=".47" stop-color="#fbdfd0" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#fbdfd0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-6" cx="-2373.16" cy="-1688.39" fx="-2373.16" fy="-1688.39" r=".5" gradientTransform="translate(427565.8425 -303819.6228) scale(180 -180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e6e878" stop-opacity=".94"/>
+      <stop offset=".18" stop-color="#e6e878" stop-opacity=".62"/>
+      <stop offset=".53" stop-color="#e6e878" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#e6e878" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-7" cx="-2373.16" cy="-1688.39" fx="-2373.16" fy="-1688.39" r=".5" gradientTransform="translate(427817.8425 -303746.6228) scale(180 -180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6f3ec" stop-opacity=".92"/>
+      <stop offset=".2" stop-color="#f6f3ec" stop-opacity=".67"/>
+      <stop offset=".53" stop-color="#f6f3ec" stop-opacity=".21"/>
+      <stop offset="1" stop-color="#f6f3ec" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-8" cx="-2373.16" cy="-1688.39" fx="-2373.16" fy="-1688.39" r=".5" gradientTransform="translate(428055.8425 -303791.6228) scale(180 -180)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#aeaad9" stop-opacity=".94"/>
+      <stop offset=".18" stop-color="#aeaad9" stop-opacity=".62"/>
+      <stop offset=".53" stop-color="#aeaad9" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#aeaad9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path id="forma-folicular" class="cls-14" d="M3.68,222c13-84,87-144,155-133,76,4,128,69,143,166,8,81-36,150-114,171C97.68,448,7.68,377,3.68,282V222Z">
+    <animate
+      attributeName="d"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M3.68,222c13-84,87-144,155-133,76,4,128,69,143,166,8,81-36,150-114,171C97.68,448,7.68,377,3.68,282V222Z;
+        M3.68,222c32-48,112-165,155-133,54-20,102,92,143,166,28,65-24,174-114,171C116.68,438,24.68,386,3.68,282V222Z;
+        M3.68,222c13-84,87-144,155-133,76,4,128,69,143,166,8,81-36,150-114,171C97.68,448,7.68,377,3.68,282V222Z"
+    />
+  </path>
+  <path id="forma-ovulacion" class="cls-13" d="M209.68,215c20-101,96-187,186-187,104-1,162,97,187,206,24,106-48,202-168,208C287.68,449,197.68,358,209.68,215Z">
+    <animate
+      attributeName="d"
+      begin="1s"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M209.68,215c20-101,96-187,186-187,104-1,162,97,187,206,24,106-48,202-168,208C287.68,449,197.68,358,209.68,215Z;
+        M209.68,215c48-70,125-160,186-187,72-24,180,118,187,206,48,90-30,220-168,208C318.68,429,183.68,376,209.68,215Z;
+        M209.68,215c20-101,96-187,186-187,104-1,162,97,187,206,24,106-48,202-168,208C287.68,449,197.68,358,209.68,215Z"
+    />
+  </path>
+  <path id="forma-lutea" class="cls-12" d="M495.68,233c30-95,85-146,152-139,75,3,144,87,160,176,19,100-40,175-141,184C557.68,455,482.68,363,495.68,233Z">
+    <animate
+      attributeName="d"
+      begin="2s"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M495.68,233c30-95,85-146,152-139,75,3,144,87,160,176,19,100-40,175-141,184C557.68,455,482.68,363,495.68,233Z;
+        M495.68,233c55-113,112-121,152-139,52-18,174,108,160,176,42,76-62,190-141,184C588.68,437,494.68,380,495.68,233Z;
+        M495.68,233c30-95,85-146,152-139,75,3,144,87,160,176,19,100-40,175-141,184C557.68,455,482.68,363,495.68,233Z"
+    />
+  </path>
+  <path id="forma-menstrual" class="cls-10" d="M727.68,223c15-107,87-180,161-177,80,3,152,80,164,186,10,102-55,188-141,207C794.68,458,709.68,362,727.68,223Z">
+    <animate
+      attributeName="d"
+      begin="3s"
+      dur="7s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keyTimes="0;0.5;1"
+      keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+      values="M727.68,223c15-107,87-180,161-177,80,3,152,80,164,186,10,102-55,188-141,207C794.68,458,709.68,362,727.68,223Z;
+        M727.68,223c42-83,115-157,161-177,55-22,175,112,164,186,42,75-68,204-141,207C827.68,436,732.68,388,727.68,223Z;
+        M727.68,223c15-107,87-180,161-177,80,3,152,80,164,186,10,102-55,188-141,207C794.68,458,709.68,362,727.68,223Z"
+    />
+  </path>
+  <circle class="cls-9" cx="148.68" cy="156" r="90"/>
+  <circle class="cls-8" cx="397.68" cy="90" r="90"/>
+  <circle class="cls-7" cx="649.68" cy="163" r="90"/>
+  <circle class="cls-11" cx="887.68" cy="118" r="90"/>
+  <path id="curva-ciclo" class="cls-3" d="M.68,207c45-67,94-55,148-51,90,3,152-66,249-66s147,75,252,73c83,0,141-57,238-45,83,1,139,34,173,81"/>
+  <circle class="cls-15" cx="148.68" cy="156" r="8"/>
+  <circle class="cls-5" cx="397.68" cy="90" r="8"/>
+  <circle class="cls-6" cx="649.68" cy="163" r="8"/>
+  <circle class="cls-17" cx="887.68" cy="118" r="8"/>
+  <g id="texto-fase-568">
+    <text class="cls-1" text-anchor="middle" x="148.68" y="215">Fase</text>
+    <text class="cls-1" text-anchor="middle" x="148.68" y="240">Folicular</text>
+    <text class="cls-4" x="85.68" y="286">Suele haber</text>
+    <text class="cls-4" x="85.68" y="312">más energía y</text>
+    <text class="cls-4" x="85.68" y="338">un sueño más</text>
+    <text class="cls-4" x="85.68" y="364">estable.</text>
+  </g>
+  <g id="texto-fase-817">
+    <text class="cls-1" text-anchor="middle" x="397.68" y="216">Ovulación</text>
+    <text class="cls-4" x="334.68" y="286">Puede ser más</text>
+    <text class="cls-4" x="334.68" y="312">ligero o con</text>
+    <text class="cls-4" x="334.68" y="338">mayor facilidad</text>
+    <text class="cls-4" x="334.68" y="364">para despertar.</text>
+  </g>
+  <g id="texto-fase-1069">
+    <text class="cls-1" text-anchor="middle" x="649.68" y="215">Fase</text>
+    <text class="cls-1" text-anchor="middle" x="649.68" y="240">Lútea</text>
+    <text class="cls-4" x="586.68" y="286">Es común sentir</text>
+    <text class="cls-4" x="586.68" y="312">más cansancio</text>
+    <text class="cls-4" x="586.68" y="338">y necesitar</text>
+    <text class="cls-4" x="586.68" y="364">más descanso.</text>
+  </g>
+  <g id="texto-fase-1307">
+    <text class="cls-1" text-anchor="middle" x="887.68" y="181.84">Fase</text>
+    <text class="cls-1" text-anchor="middle" x="887.68" y="206.84">Menstrual</text>
+    <text class="cls-4" x="823.24" y="252.84">El sueño puede</text>
+    <text class="cls-4" x="823.24" y="278.84">volverse más</text>
+    <text class="cls-4" x="823.24" y="304.84">profundo, pero</text>
+    <text class="cls-4" x="823.24" y="330.84">también verse</text>
+    <text class="cls-4" x="823.24" y="356.84">afectado por</text>
+    <text class="cls-4" x="823.24" y="382.84">molestias físicas.</text>
+  </g>
+  <path class="cls-2" d="M265.68,249v155"/>
+  <path class="cls-2" d="M529.68,249v155"/>
+  <path class="cls-2" d="M777.68,249v155"/>
+</svg>

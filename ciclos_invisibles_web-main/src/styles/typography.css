@@ -1,0 +1,92 @@
+/*
+ * Tipografía: pesos y énfasis.
+ *
+ * - acumin-pro (--font-body) llega por Typekit con todos los pesos, 100 a 900,
+ *   en redonda e itálica. Negritas e itálicas son reales.
+ * - Ciclos (--font-display) tiene un solo estilo (Regular): no existen su negrita
+ *   ni su itálica, el navegador las imitaría deformando las letras.
+ *   Por eso en textos con Ciclos el énfasis se marca con color (ver abajo).
+ *
+ * Uso en el HTML:
+ *   <strong>   idea clave del párrafo          → seminegrita (600)
+ *   <b>        palabra que debe destacar fuerte → negrita (700)
+ *   <em>       matiz, término o frase a remarcar → itálica
+ *   class="text-…"  cuando se necesita otro peso puntual (ver utilidades)
+ *
+ * En los textos de src/data/*.ts se escribe **así** para <strong> y *así* para <em>.
+ */
+
+:root {
+  --weight-thin: 100;
+  --weight-extralight: 200;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+  --weight-black: 900;
+
+  /* Peso por defecto de cada etiqueta de énfasis */
+  --weight-strong: var(--weight-semibold);
+  --weight-b: var(--weight-bold);
+
+  /* Color del énfasis en textos con Ciclos */
+  --emphasis-display-color: var(--lime);
+}
+
+strong {
+  font-weight: var(--weight-strong);
+}
+
+b {
+  font-weight: var(--weight-b);
+}
+
+em,
+i {
+  font-style: italic;
+}
+
+/* Utilidades de peso y estilo */
+.text-thin { font-weight: var(--weight-thin); }
+.text-extralight { font-weight: var(--weight-extralight); }
+.text-light { font-weight: var(--weight-light); }
+.text-regular { font-weight: var(--weight-regular); }
+.text-medium { font-weight: var(--weight-medium); }
+.text-semibold { font-weight: var(--weight-semibold); }
+.text-bold { font-weight: var(--weight-bold); }
+.text-extrabold { font-weight: var(--weight-extrabold); }
+.text-black { font-weight: var(--weight-black); }
+.text-italic { font-style: italic; }
+.text-upright { font-style: normal; }
+
+/*
+ * Textos en Ciclos: <strong> y <b> se resaltan con color en lugar de peso,
+ * y la itálica se desactiva para que no aparezca una versión deformada.
+ * Si se suma una clase nueva que use --font-display, agréguenla aquí.
+ */
+:is(
+  h1,
+  h2,
+  .subtitle,
+  .stress-subtitle,
+  .topic-home__description,
+  .tabues-description,
+  .tabues-reality
+) :is(strong, b) {
+  font-weight: inherit;
+  color: var(--emphasis-display-color);
+}
+
+:is(
+  h1,
+  h2,
+  .subtitle,
+  .stress-subtitle,
+  .topic-home__description,
+  .tabues-description,
+  .tabues-reality
+) :is(em, i) {
+  font-style: normal;
+}

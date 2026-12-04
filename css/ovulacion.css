@@ -497,21 +497,121 @@ body.cycle-phase-page .site-header__brand {
 
   .cycle {
     grid-template-columns: minmax(0, 1fr);
-    gap: 18px;
+    gap: 14px;
     margin-top: 32px;
   }
 
   .cycle__list {
-    min-width: 500px;
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+    gap: 4px;
   }
 
-  .cycle {
-    overflow-x: auto;
-    padding-bottom: 8px;
+  .cycle__phase a {
+    gap: 6px;
+    font-size: 0.65rem;
   }
 
-  .cycle__title {
-    position: sticky;
-    left: 0;
+  .cycle__dot {
+    width: 12px;
+    height: 12px;
   }
+
+  .cycle__list::before {
+    top: 6px;
+  }
+}
+
+.ovulation__feelings li.is-interactive {
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.ovulation__feelings li.is-interactive:hover,
+.ovulation__feelings li.is-interactive:focus-visible {
+  border-color: var(--cream);
+  background: var(--cream);
+  color: var(--verde);
+}
+
+.feelings-modal {
+  max-width: min(460px, 92vw);
+  padding: 0;
+  border: 1px solid var(--ovulation-line);
+  border-radius: 18px;
+  background: var(--verde);
+  color: var(--cream);
+}
+
+.feelings-modal::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(3px);
+}
+
+.feelings-modal__card {
+  position: relative;
+  padding: 26px 24px 24px;
+}
+
+.feelings-modal__close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  border: 0;
+  background: transparent;
+  color: var(--cream);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.feelings-modal__title {
+  margin: 0 24px 10px 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.feelings-modal__note {
+  margin: 0 0 18px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  opacity: 0.92;
+}
+
+.feelings-modal__links {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.feelings-modal__links li {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 14px;
+  border: 1px solid var(--ovulation-line);
+  border-radius: 12px;
+}
+
+.feelings-modal__badge {
+  color: var(--lime);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.feelings-modal__links a {
+  color: var(--cream);
+  font-size: 0.8rem;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.feelings-modal__links a:hover {
+  color: var(--lime);
+  text-decoration: underline;
 }

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1366 768">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        letter-spacing: 0em;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4, .cls-5, .cls-6, .cls-7, .cls-8 {
+        isolation: isolate;
+      }
+
+      .cls-5 {
+        font-size: 41px;
+      }
+
+      .cls-5, .cls-7, .cls-8 {
+        fill: #fff0e6;
+      }
+
+      .cls-5, .cls-8 {
+        font-family: Ciclos-Regular, Ciclos;
+      }
+
+      .cls-9 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-2);
+        opacity: .94;
+      }
+
+      .cls-10 {
+        letter-spacing: 0em;
+      }
+
+      .cls-7 {
+        font-family: AcuminPro-Regular, 'Acumin Pro';
+        font-size: 22px;
+      }
+
+      .cls-11 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-12 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-13 {
+        letter-spacing: 0em;
+      }
+
+      .cls-8 {
+        font-size: 65px;
+      }
+
+      .cls-14 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-15 {
+        letter-spacing: 0em;
+      }
+
+      .cls-16 {
+        letter-spacing: 0em;
+      }
+
+      .cls-17 {
+        letter-spacing: 0em;
+      }
+
+      .cls-18 {
+        fill: none;
+        stroke: #fff0e6;
+        stroke-width: 1.3px;
+      }
+
+      .cls-19 {
+        letter-spacing: .02em;
+      }
+
+      .cls-20 {
+        letter-spacing: .02em;
+      }
+
+      .cls-21 {
+        letter-spacing: .02em;
+      }
+
+      .cls-22 {
+        letter-spacing: .03em;
+      }
+
+      .cls-23 {
+        letter-spacing: 0em;
+      }
+    </style>
+    <style>
+      #forma-tabu,
+      #forma-respuesta {
+        transform-box: fill-box;
+        transform-origin: center;
+        transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1);
+      }
+
+      svg:hover #forma-tabu {
+        transform: translate(8px, -4px) scale(1.05);
+      }
+
+      svg:hover #forma-respuesta {
+        transform: translate(-8px, 6px) scale(1.05);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #forma-tabu,
+        #forma-respuesta {
+          transition: none;
+        }
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="287.28" y1="690.11" x2="287.98" y2="691.11" gradientTransform="translate(-154379.6044 348520.6228) scale(538.2142 -504.0173)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f1847c"><animate attributeName="stop-color" dur="9s" values="#f1847c;#cc8171;#f1847c" repeatCount="indefinite"/></stop>
+      <stop offset=".58" stop-color="#cc8171" stop-opacity=".91"><animate attributeName="stop-color" dur="9s" values="#cc8171;#637f58;#cc8171" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#637f58" stop-opacity=".7"><animate attributeName="stop-color" dur="9s" values="#637f58;#f1847c;#637f58" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="287.47" y1="690.25" x2="288.17" y2="691.15" gradientTransform="translate(-168963.5154 380278.5061) scale(590.2337 -550.0007)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b9871" stop-opacity=".72"><animate attributeName="stop-color" dur="9s" values="#8b9871;#547f50;#8b9871" repeatCount="indefinite"/></stop>
+      <stop offset=".65" stop-color="#547f50" stop-opacity=".86"><animate attributeName="stop-color" dur="9s" values="#547f50;#97b878;#547f50" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#97b878" stop-opacity=".86"><animate attributeName="stop-color" dur="9s" values="#97b878;#8b9871;#97b878" repeatCount="indefinite"/></stop>
+    </linearGradient>
+  </defs>
+  <g id="Formas-centrales">
+    <path id="forma-tabu" class="cls-3" d="M192.99,330.29c40-109,151-190,257-184,103,3,140,78,193,154,70,95,92,207,8,276-57,46-124,37-183,58-88,32-185,14-241-44C156.99,519.29,151.99,425.29,192.99,330.29Z">
+      <animate attributeName="d" dur="7.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" values="M192.99,330.29c40-109,151-190,257-184,103,3,140,78,193,154,70,95,92,207,8,276-57,46-124,37-183,58-88,32-185,14-241-44C156.99,519.29,151.99,425.29,192.99,330.29Z;M192.99,330.29c60,-87,165,-210,257,-184,118,-12,151,96,193,154,58,110,101,220,8,276-74,72-145,48-183,58-72,22-165,3-241,-44C142.99,522.29,167.99,414.29,192.99,330.29Z;M192.99,330.29c40-109,151-190,257-184,103,3,140,78,193,154,70,95,92,207,8,276-57,46-124,37-183,58-88,32-185,14-241-44C156.99,519.29,151.99,425.29,192.99,330.29Z"/>
+    </path>
+    <path id="forma-respuesta" class="cls-6" d="M638.99,299.29c60-87,106-170,256-170,131,2,259,123,260,274,1,101-28,207-101,254-76,49-142-5-212,14-83,20-171,4-230-65C537.99,521.29,553.99,422.29,638.99,299.29Z">
+      <animate attributeName="d" begin="1s" dur="8.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" values="M638.99,299.29c60-87,106-170,256-170,131,2,259,123,260,274,1,101-28,207-101,254-76,49-142-5-212,14-83,20-171,4-230-65C537.99,521.29,553.99,422.29,638.99,299.29Z;M638.99,299.29c78,-74,117,-184,256,-170,112,-10,242,139,260,274,22,118,-13,220,-101,254-94,69-157,-20-212,14-66,10-155,-8-230,-65C515.99,507.29,571.99,438.29,638.99,299.29Z;M638.99,299.29c60-87,106-170,256-170,131,2,259,123,260,274,1,101-28,207-101,254-76,49-142-5-212,14-83,20-171,4-230-65C537.99,521.29,553.99,422.29,638.99,299.29Z"/>
+    </path>
+  </g>
+  <path class="cls-18" d="M372.99,233.29h89c12.7,0,23,10.3,23,23h0c0,12.7-10.3,23-23,23h-89c-12.7,0-23-10.3-23-23h0C349.99,243.59,360.29,233.29,372.99,233.29Z"/>
+  <text class="cls-7" transform="translate(384.41 263.29)"><tspan class="cls-14" x="0" y="0">E</tspan><tspan class="cls-9" x="12.91" y="0">l tabú</tspan></text>
+  <g class="cls-4">
+    <text class="cls-8" transform="translate(200.04 374.58)"><tspan x="0" y="0">“</tspan><tspan class="cls-11" x="39" y="0">N</tspan><tspan x="87.81" y="0">o es un tema </tspan><tspan x="67.96" y="72">para </tspan><tspan class="cls-20" x="197.3" y="72">h</tspan><tspan x="232.34" y="72">ab</tspan><tspan class="cls-15" x="291.94" y="72">l</tspan><tspan class="cls-1" x="311.25" y="72">ar </tspan><tspan x="58.82" y="144">en público.”</tspan></text>
+  </g>
+  <path class="cls-18" d="M816.99,232.2h122c12.7,0,23,10.3,23,23h0c0,12.7-10.3,23-23,23h-122c-12.7,0-23-10.3-23-23h0C793.99,242.5,804.29,232.2,816.99,232.2Z"/>
+  <text class="cls-7" transform="translate(824.25 262.2)"><tspan class="cls-23" x="0" y="0">L</tspan><tspan x="12.52" y="0">a </tspan><tspan class="cls-17" x="29.72" y="0">r</tspan><tspan x="37.29" y="0">eali</tspan><tspan class="cls-13" x="70.86" y="0">d</tspan><tspan x="83.29" y="0">ad</tspan></text>
+  <g class="cls-4">
+    <text class="cls-5" transform="translate(780.3 355.04)"><tspan x="0" y="0">“El silencio </tspan><tspan x="-78.88" y="43">man</tspan><tspan class="cls-12" x="-2.83" y="43">t</tspan><tspan class="cls-2" x="8.24" y="43">iene </tspan><tspan class="cls-16" x="87.66" y="43">l</tspan><tspan x="99.83" y="43">os </tspan><tspan class="cls-22" x="149.89" y="43">t</tspan><tspan x="163.46" y="43">abúes; </tspan><tspan class="cls-21" x="-83.76" y="86">h</tspan><tspan x="-61.66" y="86">ab</tspan><tspan class="cls-16" x="-24.07" y="86">l</tspan><tspan x="-11.89" y="86">ar</tspan><tspan class="cls-16" x="21.28" y="86">l</tspan><tspan x="33.46" y="86">o p</tspan><tspan class="cls-19" x="84.5" y="86">e</tspan><tspan class="cls-10" x="103.93" y="86">rmite crear </tspan><tspan x="-68.55" y="129">espacios más justos </tspan><tspan x="-24.85" y="172">y respetuosos.”</tspan></text>
+    <text/>
+  </g>
+</svg>

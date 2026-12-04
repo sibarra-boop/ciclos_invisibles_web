@@ -28,6 +28,7 @@ const diagram = /<svg[^>]*\b(role|aria-label|aria-labelledby)=/.test(svg)
   bodyClass="cycle-phase-page"
 >
   <main class="ovulation">
+    <script is:inline src="../../LinkSentirnos/feelings-links.js" defer></script>
     <section class="ovulation__hero" aria-labelledby={`${topic.slug}-title`}>
       <div class="ovulation__intro">
         <p class="ovulation__eyebrow">Fases del ciclo</p>
@@ -81,7 +82,6 @@ const diagram = /<svg[^>]*\b(role|aria-label|aria-labelledby)=/.test(svg)
           aria-hidden="true"
         ></span>
         <span>Explora<br />más relaciones</span>
-        <span class="ovulation__arrow" aria-hidden="true">→</span>
       </a>
     </section>
 

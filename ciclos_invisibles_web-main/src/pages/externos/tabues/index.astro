@@ -1,0 +1,142 @@
+---
+import { assetUrl, inlineSvg } from "../../../lib/assets";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import "../../../../css/ovulacion.css";
+
+/*
+ * Slides de la galería: cada tabú tiene su versión interna y externa.
+ * Los SVG van inline (dentro de <template>) en lugar de cargarse con <object>:
+ * no dependen de la red, usan las fuentes de la página y funcionan igual en dev y en producción.
+ * Los nombres de fuente de Illustrator no coinciden con los de Typekit; se agregan como alternativa.
+ */
+const typekitFonts = (svg: string) =>
+  svg
+    .replaceAll("AJensonPro-Capt, 'Adobe Jenson Pro'", "AJensonPro-Capt, 'Adobe Jenson Pro', adobe-jenson-pro-caption, serif")
+    .replaceAll("AJensonPro-ItSubh, 'Adobe Jenson Pro'", "AJensonPro-ItSubh, 'Adobe Jenson Pro', adobe-jenson-pro-subhead, serif")
+    .replaceAll("AcuminPro-Regular, 'Acumin Pro'", "AcuminPro-Regular, 'Acumin Pro', acumin-pro, sans-serif")
+    .replace("<svg", '<svg aria-hidden="true" focusable="false"');
+
+const tabuSlides = Array.from({ length: 5 }, (_, index) => [
+  `/img/internos/tabu_interno${index + 1}.svg`,
+  `/img/externos/tabu_externo${index + 1}.svg`,
+])
+  .flat()
+  .map((path) => typekitFonts(inlineSvg(path)));
+---
+
+<BaseLayout
+  title="Tabúes | Ciclos Invisibles"
+  description="Ideas, frases y creencias sobre la menstruación influyen en la forma en que la vivimos, hablamos y entendemos."
+  bodyClass="tabues-page"
+>
+  <main class="tabues-main">
+    <section class="tabues-hero" aria-labelledby="tabues-title">
+      <div class="tabues-intro">
+        <p class="tabues-eyebrow">Estímulos externos</p>
+        <h1 id="tabues-title">Tabúes</h1>
+        <p class="tabues-description">
+          Ideas, frases y creencias que aún circulan sobre la menstruación y condicionan la forma en que la vivimos, hablamos y entendemos.
+        </p>
+      </div>
+
+      <div
+        class="tabues-scene"
+        role="group"
+        aria-label="Un mito y una realidad sobre la menstruación"
+        data-gallery-active="true"
+      >
+        <div
+          class="tabues-art"
+          role="img"
+          aria-label="Tabú: «Ya eres toda una mujercita». Realidad: La menstruación no dicta qué es ser mujer ni define mi identidad de género."
+        >
+          <Fragment set:html={tabuSlides[0]} />
+        </div>
+        {tabuSlides.map((svg) => <template class="tabues-slide" set:html={svg} />)}
+        <article class="tabues-panel tabues-panel--taboo">
+          <span class="tabues-label">El tabú</span>
+          <p class="tabues-quote">“Seguro no<br />puedes hacer<br />nada.”</p>
+        </article>
+        <article class="tabues-panel tabues-panel--reality">
+          <span class="tabues-label">La realidad</span>
+          <p class="tabues-reality">
+            Puedo continuar<br />con mis actividades,<br />aunque a veces<br />necesite adaptarlas<br />según el dolor o<br />el cansancio.
+          </p>
+        </article>
+        <button class="tabues-arrow tabues-arrow--previous" type="button" aria-label="Mostrar otro tabú aleatorio (flecha izquierda)">
+          <img src={assetUrl("/img/externos/flecha1tabues.svg")} alt="" />
+        </button>
+        <button class="tabues-arrow tabues-arrow--next" type="button" aria-label="Mostrar otro tabú aleatorio (flecha derecha)">
+          <img src={assetUrl("/img/externos/flecha2tabues.svg")} alt="" />
+        </button>
+        <span class="tabues-gallery-status" role="status" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <section class="tabues-details" aria-labelledby="tabues-influence-title">
+      <img class="stress-wave" src={assetUrl("/img/externos/fondo_externos.svg")} alt="" aria-hidden="true" />
+      <h2 id="tabues-influence-title">¿Qué más influye?</h2>
+      <ul class="tabues-influence-list" aria-label="Factores relacionados con los tabúes">
+        <li><a href="/externos/entorno/">Entorno social</a></li>
+        <li><a href="/externos/informacion/">Educación</a></li>
+        <li><a href="/externos/informacion/">Sistema de salud</a></li>
+        <li><a href="/externos/informacion/">Industria de productos</a></li>
+        <li><a href="/externos/autopercepcion/">Cultura y medios</a></li>
+      </ul>
+
+      <nav class="external-cycle" aria-label="Explora otros estímulos externos">
+        <h2 class="external-cycle__title">Explora otros<br />estímulos externos</h2>
+        <ol class="external-cycle__list">
+          <li class="external-cycle__current">
+            <a href="/externos/tabues/" aria-current="page">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Tabúes</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/sueno/">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Sueño</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/estres/">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Estrés</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/autopercepcion/">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Autopercepción</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/entorno/">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Entorno</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/informacion/">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Información<br />y cuidados</span>
+            </a>
+          </li>
+        </ol>
+      </nav>
+      <a class="ovulation__explore external-relations-button" href="/">
+        <span
+          class="ovulation__explore-blob"
+          style={`--explore-mask: url("${assetUrl("/img/internos/ovulacion_internos_ex.svg")}")`}
+          aria-hidden="true"
+        ></span>
+        <span>Explora<br />más relaciones</span>
+        <span class="ovulation__arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+  <script>
+    import "../../../scripts/tabues-gallery";
+  </script>
+</BaseLayout>

@@ -1,0 +1,20 @@
+---
+import TopicHome from "../../components/sections/TopicHome.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Interno | Ciclos Invisibles" bodyClass="internos-home">
+  <TopicHome
+    id="internos"
+    title="Lo que sucede dentro de ti."
+    description="Un ciclo en constante transformación. Cuatro fases, múltiples procesos y **una experiencia que nunca es exactamente igual**."
+    buttonLabel="Explora las fases"
+    buttonTarget="fases"
+    diagram="/img/internos/homeinternos.svg"
+  />
+</BaseLayout>
+
+<script>
+  // Animación GSAP de los blobs: click en "Explora las fases", hover y mousemove.
+  import "../../scripts/topic-home-blobs";
+</script>

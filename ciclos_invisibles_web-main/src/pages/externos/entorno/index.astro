@@ -1,0 +1,118 @@
+---
+import { assetUrl, inlineSvg } from "../../../lib/assets";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import "../../../../css/ovulacion.css";
+---
+
+<BaseLayout
+  title="Entorno | Ciclos Invisibles"
+  description="Las condiciones de nuestro entorno, el ritmo de trabajo, la organización del tiempo y las redes de apoyo pueden influir en cómo experimentamos el ciclo menstrual."
+  bodyClass="entorno-page"
+>
+  <main class="stress-main">
+    <section class="stress-hero" aria-labelledby="entorno-title">
+      <div class="stress-intro">
+        <p class="stress-eyebrow">Estímulos externos</p>
+        <h1 id="entorno-title">Entorno</h1>
+        <p class="stress-subtitle">Trabajo, tiempo<br />y condiciones de vida</p>
+        <p class="stress-description">
+          Las <strong>condiciones de nuestro entorno</strong> —como el ritmo de trabajo, la organización del tiempo, el espacio en el que vivimos y las <em>redes de apoyo</em>— pueden influir en cómo experimentamos el ciclo menstrual.
+        </p>
+      </div>
+
+      <figure
+        class="stress-diagram"
+        role="img"
+        aria-label="Diagrama de factores del entorno: ritmo de vida, espacio y bienestar, condiciones de trabajo y redes de apoyo."
+      >
+        <Fragment set:html={inlineSvg("/img/externos/Entorno.svg")} />
+      </figure>
+    </section>
+
+    <section class="stress-details" aria-labelledby="entorno-factors-title">
+      <img class="stress-wave" src={assetUrl("/img/externos/fondo_externos.svg")} alt="" aria-hidden="true" />
+
+      <h2 id="entorno-factors-title">Factores del entorno</h2>
+      <div class="stress-details-row">
+        <ul class="stress-influence-list" aria-label="Factores que influyen en el entorno">
+          <li>
+            <a href="/externos/estres/">
+              <img src={assetUrl("/img/externos/libreta1entorno.svg")} alt="" />
+              <span>Organización<br />del tiempo</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/autopercepcion/">
+              <img src={assetUrl("/img/externos/casa2entorno.svg")} alt="" />
+              <span>Espacio<br />cotidiano</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/autopercepcion/">
+              <img src={assetUrl("/img/externos/person3entorno.svg")} alt="" />
+              <span>Redes y<br />vínculos</span>
+            </a>
+          </li>
+        </ul>
+
+        <aside class="stress-fact" aria-labelledby="entorno-fact-title">
+          <h2 id="entorno-fact-title">Sabías que...</h2>
+          <p>
+            Un entorno con <strong>mayor apoyo, flexibilidad y espacios de descanso</strong> puede hacer que transitemos el ciclo con <em>más bienestar y menos carga</em>.
+          </p>
+        </aside>
+      </div>
+
+      <nav class="external-cycle" aria-label="Explora otros estímulos externos">
+        <h2 class="external-cycle__title">Explora otros<br />estímulos externos</h2>
+        <ol class="external-cycle__list">
+          <li>
+            <a href="/externos/tabues/">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Tabúes</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/sueno/">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Sueño</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/estres/">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Estrés</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/autopercepcion/">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Autopercepción</span>
+            </a>
+          </li>
+          <li class="external-cycle__current">
+            <a href="/externos/entorno/" aria-current="page">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Entorno</span>
+            </a>
+          </li>
+          <li>
+            <a href="/externos/informacion/">
+              <span class="external-cycle__dot" aria-hidden="true"></span>
+              <span>Información<br />y cuidados</span>
+            </a>
+          </li>
+        </ol>
+      </nav>
+      <a class="ovulation__explore external-relations-button" href="/">
+        <span
+          class="ovulation__explore-blob"
+          style={`--explore-mask: url("${assetUrl("/img/internos/ovulacion_internos_ex.svg")}")`}
+          aria-hidden="true"
+        ></span>
+        <span>Explora<br />más relaciones</span>
+        <span class="ovulation__arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+</BaseLayout>

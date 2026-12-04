@@ -1,0 +1,26 @@
+---
+import { assetUrl } from "../lib/assets";
+import HomeDiagram from "../components/sections/HomeDiagram.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Ciclos Invisibles">
+  <main class="hero home-hero">
+    <section class="intro">
+      <a href="https://www.ciclosinvisibles.com/" class="brand-wrap" aria-label="Ciclos Invisibles">
+        <img src={assetUrl("/img/logo_ciclos.svg")} alt="Logo de Ciclos Invisibles" class="brand-logo" />
+      </a>
+
+      <h2>Todo lo que sentimos tiene contexto.</h2>
+
+      <p>
+        Explora cómo se relacionan<br />
+        <strong>nuestros procesos, emociones<br />
+        y el entorno</strong> que nos rodea.
+      </p>
+
+      <p><em>Haz clic en un punto<br />para descubrir más</em></p>
+    </section>
+    <HomeDiagram />
+  </main>
+</BaseLayout>
