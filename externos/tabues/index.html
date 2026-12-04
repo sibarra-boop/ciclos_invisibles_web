@@ -78,6 +78,16 @@
             <li><a href="/externos/informacion/">Sistema de salud</a></li>
             <li><a href="/externos/informacion/">Industria de productos</a></li>
             <li><a href="/externos/autopercepcion/">Cultura y medios</a></li>
+            <li class="tabues-influence-list__reflection">
+              <button
+                class="tabues-reflection-trigger"
+                type="button"
+                aria-haspopup="dialog"
+                aria-controls="tabues-reflection"
+              >
+                ¿Qué has escuchado sobre los ciclos menstruales?
+              </button>
+            </li>
           </ul>
 
           <nav class="external-cycle" aria-label="Explora otros estímulos externos">
@@ -126,6 +136,40 @@
             <span>Explora<br />más relaciones</span>
           </a>
         </section>
+        <dialog
+          class="feelings-modal tabues-reflection"
+          id="tabues-reflection"
+          aria-labelledby="tabues-reflection-title"
+        >
+          <div class="feelings-modal__card">
+            <button class="feelings-modal__close" type="button" aria-label="Cerrar">×</button>
+            <h2 class="feelings-modal__title" id="tabues-reflection-title">
+              ¿Qué has escuchado sobre los ciclos menstruales?
+            </h2>
+            <p class="feelings-modal__note">
+              Cada cuerpo vive y reconoce su ciclo de manera distinta. Compartir lo que escuchamos, sentimos o aprendemos permite construir otras formas de entender la menstruación. Puede ser una frase, una creencia, un consejo o algo que alguna vez te hizo cuestionar tu cuerpo.
+            </p>
+            <form class="tabues-reflection__form" id="tabues-reflection-form" aria-labelledby="tabues-reflection-heading">
+              <h3 class="tabues-reflection__heading" id="tabues-reflection-heading">COMPARTE TU REFLEXIÓN</h3>
+              <label class="tabues-reflection__label" for="tabues-reflection-input">Tu reflexión</label>
+              <textarea
+                class="tabues-reflection__input"
+                id="tabues-reflection-input"
+                name="reflection"
+                rows="5"
+                placeholder="Escribe aquí tu reflexión."
+                aria-describedby="tabues-reflection-guidance"
+                required
+              ></textarea>
+              <p class="tabues-reflection__guidance" id="tabues-reflection-guidance">
+                No hay respuestas correctas o incorrectas. Cada experiencia aporta una perspectiva distinta.
+              </p>
+              <p class="tabues-reflection__privacy">Se guardará solo en este navegador; no se compartirá en línea.</p>
+              <button class="tabues-reflection__submit" type="submit">Subir al archivo</button>
+              <p class="tabues-reflection__status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </dialog>
       </main>
     </div>
 
@@ -154,5 +198,6 @@
       </div>
     </footer>
     <script src="/js/tabues-gallery.js" defer></script>
+    <script src="/js/tabues-reflection.js" defer></script>
   </body>
 </html>

@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Archivo de voces | Tabúes | Ciclos Invisibles"
+  description="Reflexiones sobre lo que hemos escuchado acerca de los ciclos menstruales."
+  bodyClass="tabues-archive-page"
+>
+  <main class="tabues-archive" aria-labelledby="tabues-archive-title">
+    <p class="tabues-archive__eyebrow">Tabúes</p>
+    <h1 class="tabues-archive__title" id="tabues-archive-title">Lo que hemos escuchado</h1>
+    <p class="tabues-archive__intro">
+      Las reflexiones se guardan en este navegador. Rebotan al aparecer, permanecen 30 segundos y luego desaparecen de la pantalla; volverán a mostrarse si visitas este archivo otra vez.
+    </p>
+    <ul class="tabues-archive__list" id="tabues-archive-list" aria-label="Reflexiones sobre los ciclos menstruales"></ul>
+    <p class="tabues-archive__empty" id="tabues-archive-empty">
+      Aún no hay reflexiones en este navegador. Vuelve a Tabúes para compartir la tuya.
+    </p>
+    <p class="tabues-archive__status" id="tabues-archive-status" role="status" aria-live="polite"></p>
+    <a class="tabues-archive__back" href="/externos/tabues/">Volver a Tabúes</a>
+  </main>
+  <script>
+    import "../../../scripts/tabues-archive";
+  </script>
+</BaseLayout>

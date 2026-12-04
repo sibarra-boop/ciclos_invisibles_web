@@ -530,6 +530,7 @@ svg {
   text-decoration: none;
   font-family: var(--font-body-bold);
   pointer-events: none;
+  text-shadow: 0px 0px 5px var(--verde);
 }
 
 .chart-1 {
@@ -545,7 +546,6 @@ svg {
 .chart-link span {
   background: none;
   border: 0;
-  text-shadow: 0px 0px 5px var(--verde);
 }
 .chart-link p {
   opacity: .8;
