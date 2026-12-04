@@ -132,3 +132,40 @@
     width: min(100%, 585px);
   }
 }
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .internos-home .hero,
+  .externos-home .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--tablet-layout-gap);
+    min-height: auto;
+    padding-top: 0;
+  }
+
+  .internos-home .intro,
+  .externos-home .intro {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .internos-home .topic-home__content,
+  .externos-home .topic-home__content {
+    width: min(100%, 320px);
+    margin-inline: auto;
+    padding-left: 0;
+  }
+
+  .internos-home .topic-home__description,
+  .externos-home .topic-home__description {
+    margin-inline: auto;
+  }
+
+  .internos-home .button,
+  .externos-home .button {
+    margin-inline: auto;
+  }
+
+  .externos-home__graphic {
+    width: min(100%, 585px);
+  }
+}
