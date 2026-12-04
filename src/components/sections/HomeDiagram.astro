@@ -111,6 +111,58 @@ const externos = {
     const pairs = Array.from(chart.querySelectorAll<HTMLElement>(".chart-link[data-target]"))
       .map((label) => ({ label, circle: document.getElementById(label.dataset.target ?? "") }))
       .filter((pair): pair is { label: HTMLElement; circle: HTMLElement } => pair.circle !== null);
+    const circleLinks = Array.from(chart.querySelectorAll<SVGAElement>(".circle-link"));
+    const labelsByTarget = new Map(pairs.map(({ label }) => [label.dataset.target ?? "", label]));
+    const circleLinksByTarget = new Map(
+      circleLinks.map((link) => [link.querySelector("circle")?.id ?? "", link]),
+    );
+    const touchSelection = window.matchMedia("(max-width: 640px) and (hover: none)");
+
+    const selectCircle = (selectedLink: SVGAElement | null) => {
+      chart.classList.toggle("has-selection", selectedLink !== null);
+
+      for (const link of circleLinks) {
+        const selected = link === selectedLink;
+        const circle = link.querySelector("circle");
+        link.classList.toggle("is-selected", selected);
+        if (circle) labelsByTarget.get(circle.id)?.classList.toggle("is-selected", selected);
+      }
+    };
+
+    for (const link of circleLinks) {
+      link.addEventListener("click", (event) => {
+        if (!touchSelection.matches || event.detail === 0 || link.classList.contains("is-selected")) return;
+        event.preventDefault();
+        selectCircle(link);
+      });
+    }
+
+    for (const { label } of pairs) {
+      const circleLink = circleLinksByTarget.get(label.dataset.target ?? "");
+      if (!circleLink) continue;
+
+      label.addEventListener("click", (event) => {
+        if (!touchSelection.matches || event.detail === 0) return;
+        event.stopPropagation();
+        if (circleLink.classList.contains("is-selected")) {
+          circleLink.dispatchEvent(
+            new MouseEvent("click", { bubbles: true, cancelable: true, detail: 1, view: window }),
+          );
+          return;
+        }
+        selectCircle(circleLink);
+      });
+    }
+
+    chart.addEventListener("click", (event) => {
+      if (
+        touchSelection.matches &&
+        event.target instanceof Element &&
+        !event.target.closest(".circle-link")
+      ) {
+        selectCircle(null);
+      }
+    });
 
     const update = () => {
       const chartRect = chart.getBoundingClientRect();
@@ -119,8 +171,18 @@ const externos = {
         // así que el centro de getBoundingClientRect es el centro real.
         // El CSS (translate -50% -50%) centra la etiqueta sobre este punto.
         const rect = circle.getBoundingClientRect();
-        label.style.left = `${rect.left + rect.width / 2 - chartRect.left}px`;
-        label.style.top = `${rect.top + rect.height / 2 - chartRect.top}px`;
+        let left = rect.left + rect.width / 2 - chartRect.left;
+        let top = rect.top + rect.height / 2 - chartRect.top;
+
+        if (touchSelection.matches && label.classList.contains("is-selected")) {
+          const labelRect = label.getBoundingClientRect();
+          const halfHeight = labelRect.height / 2;
+          left = Math.max(labelRect.width / 2 + 8, Math.min(chartRect.width - labelRect.width / 2 - 8, left));
+          top = Math.max(halfHeight + 8, Math.min(chartRect.height - halfHeight - 8, top));
+        }
+
+        label.style.left = `${left}px`;
+        label.style.top = `${top}px`;
       }
       requestAnimationFrame(update);
     };

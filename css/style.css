@@ -401,8 +401,8 @@ svg {
   animation: spin 30s linear infinite;
 }
 
-#externos:hover,
-#internos:hover {
+#externos:is(:hover, :active),
+#internos:is(:hover, :active) {
   animation-play-state: paused;
 }
 
@@ -552,7 +552,7 @@ svg {
 }
 
 .circle-link circle {
-  transition: filter 160ms ease;
+  transition: filter 160ms ease, transform 180ms ease;
 }
 
 #tabues,
@@ -917,6 +917,14 @@ h2 {
     height: 560px;
   }
 
+  #chart .chart-link {
+    width: max-content;
+    max-width: 6.5em;
+    font-size: 0.75rem;
+    line-height: 1.1;
+    white-space: normal;
+  }
+
   .circle-1 { width: 190px; height: 190px; }
   .circle-2 { width: 300px; height: 300px; }
   .circle-3 { width: 420px; height: 420px; }
@@ -926,4 +934,45 @@ h2 {
   .category img { width: 34px; height: 34px; }
   .center-mark { width: 120px; height: 120px; }
   .center-mark img { width: 90px; height: 90px; }
+}
+
+@media (max-width: 640px) {
+  #chart svg {
+    overflow: visible;
+  }
+
+  #chart .chart-1 {
+    display: none;
+  }
+
+  #chart .circle-link.is-selected circle {
+    transform: scale(1.45);
+    filter: drop-shadow(0 0 7px var(--circle-glow))
+      drop-shadow(0 0 14px var(--circle-glow));
+  }
+
+  #chart .chart-link.is-selected {
+    z-index: 3;
+    pointer-events: auto;
+    max-width: min(12em, calc(100vw - 32px), calc(100% - 16px));
+    box-sizing: border-box;
+    padding: 8px 12px;
+    border: 1px solid var(--lime);
+    border-radius: 999px;
+    background: rgb(53 77 52 / 82%);
+    color: var(--lime);
+    font-size: clamp(1rem, 4.5vw, 1.15rem);
+    line-height: 1.15;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
+  #chart.has-selection #externos,
+  #chart.has-selection #internos {
+    animation-play-state: running;
+  }
 }

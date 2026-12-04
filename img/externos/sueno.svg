@@ -16,7 +16,7 @@
         transition: fill 300ms ease;
       }
 
-      svg:hover .cls-1 {
+      svg:is(:hover, :active) .cls-1 {
         fill: #e6e878;
       }
 
@@ -294,19 +294,19 @@
         transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1);
       }
 
-      svg:hover #forma-folicular {
+      svg:is(:hover, :active) #forma-folicular {
         transform: translate(14px, -3px) scale(1.08);
       }
 
-      svg:hover #forma-ovulacion {
+      svg:is(:hover, :active) #forma-ovulacion {
         transform: translate(3px, -5px) scale(1.08);
       }
 
-      svg:hover #forma-lutea {
+      svg:is(:hover, :active) #forma-lutea {
         transform: translate(-4px, -10px) scale(1.08);
       }
 
-      svg:hover #forma-menstrual {
+      svg:is(:hover, :active) #forma-menstrual {
         transform: translate(-14px, -7px) scale(1.08);
       }
 

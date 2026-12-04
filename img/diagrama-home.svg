@@ -69,8 +69,8 @@
         cursor: pointer;
       }
 
-      #externos:hover,
-      #internos:hover {
+      #externos:is(:hover, :active),
+      #internos:is(:hover, :active) {
         animation-play-state: paused;
       }
 

@@ -257,8 +257,8 @@
         }
       }
 
-      svg:hover text,
-      svg:hover .info-annotation {
+      svg:is(:hover, :active) text,
+      svg:is(:hover, :active) .info-annotation {
         animation: none;
         opacity: 1;
       }

@@ -145,6 +145,7 @@
 
 /* Sin JS, al menos el elemento bajo el cursor o con foco reacciona */
 .topic-home__graphic a:hover text,
+.topic-home__graphic a:active text,
 .topic-home__graphic a:focus-visible text {
   fill: var(--lime);
 }
@@ -249,5 +250,41 @@
 @media (max-width: 640px) {
   .topic-detail {
     padding-top: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  #chart svg {
+    overflow: visible;
+  }
+
+  #chart .circle-link.is-selected circle {
+    transform: scale(1.45);
+    filter: drop-shadow(0 0 7px var(--circle-glow))
+      drop-shadow(0 0 14px var(--circle-glow));
+  }
+
+  #chart .chart-link.is-selected {
+    z-index: 3;
+    pointer-events: auto;
+    max-width: min(12em, calc(100vw - 32px), calc(100% - 16px));
+    box-sizing: border-box;
+    padding: 8px 12px;
+    border: 1px solid var(--lime);
+    border-radius: 999px;
+    background: rgb(53 77 52 / 82%);
+    color: var(--lime);
+    font-size: clamp(1rem, 4.5vw, 1.15rem);
+    line-height: 1.15;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
+  #chart.has-selection #externos,
+  #chart.has-selection #internos {
+    animation-play-state: running;
   }
 }

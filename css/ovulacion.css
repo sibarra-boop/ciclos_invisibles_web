@@ -231,6 +231,7 @@ body.cycle-phase-page .site-header__brand {
 }
 
 .ovulation__explore:hover,
+.ovulation__explore:active,
 .ovulation__explore:focus-visible {
   z-index: 1;
   color: var(--verde);
@@ -238,6 +239,7 @@ body.cycle-phase-page .site-header__brand {
 }
 
 .ovulation__explore:hover .ovulation__explore-blob,
+.ovulation__explore:active .ovulation__explore-blob,
 .ovulation__explore:focus-visible .ovulation__explore-blob {
   animation-duration: 3.2s;
   filter: saturate(1.16);
@@ -425,11 +427,13 @@ body.cycle-phase-page .site-header__brand {
   }
 
   .ovulation__explore:hover,
+  .ovulation__explore:active,
   .ovulation__explore:focus-visible {
     transform: none;
   }
 
   .ovulation__explore:hover .ovulation__explore-blob,
+  .ovulation__explore:active .ovulation__explore-blob,
   .ovulation__explore:focus-visible .ovulation__explore-blob {
     animation: none;
   }

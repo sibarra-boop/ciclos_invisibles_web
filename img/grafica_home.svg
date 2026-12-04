@@ -19,7 +19,7 @@
         cursor: pointer;
       }
 
-      #orbits:hover {
+      #orbits:is(:hover, :active) {
         animation-play-state: paused;
       }
 
