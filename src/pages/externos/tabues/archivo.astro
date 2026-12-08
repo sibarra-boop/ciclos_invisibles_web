@@ -1,5 +1,7 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+
+const tabuesUrl = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/externos/tabues/`;
 ---
 
 <BaseLayout
@@ -18,7 +20,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
       Aún no hay reflexiones en este navegador. Vuelve a Tabúes para compartir la tuya.
     </p>
     <p class="tabues-archive__status" id="tabues-archive-status" role="status" aria-live="polite"></p>
-    <a class="tabues-archive__back" href="/externos/tabues/">Volver a Tabúes</a>
+    <a class="tabues-archive__back" href={tabuesUrl}>Volver a Tabúes</a>
   </main>
   <script>
     import "../../../scripts/tabues-archive";

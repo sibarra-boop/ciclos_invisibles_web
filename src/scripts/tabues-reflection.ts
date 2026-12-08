@@ -67,7 +67,8 @@ form.addEventListener("submit", (event) => {
       createdAt: Date.now(),
     });
     window.localStorage.setItem(storageKey, JSON.stringify(reflections));
-    window.location.assign("/externos/tabues/archivo/");
+    const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
+    window.location.assign(`${baseUrl}/externos/tabues/archivo/`);
   } catch (error) {
     console.error("No se pudo guardar la reflexión en el archivo local:", error);
     status.textContent = "No se pudo guardar en este navegador. Intenta de nuevo.";
